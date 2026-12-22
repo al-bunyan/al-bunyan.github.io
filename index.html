@@ -134,6 +134,11 @@
     .hero-title{font-size:clamp(2.4rem,5.5vw,4.4rem);font-weight:800;line-height:1.18;margin-bottom:1.5rem;letter-spacing:-.01em}
     .hero-subtitle{font-size:clamp(1.05rem,2vw,1.25rem);color:rgba(255,255,255,.86);max-width:640px;margin-bottom:2.5rem;font-weight:300}
     .hero-cta-group{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:3.5rem}
+    .hero-cta-group .contact-btn{min-height:48px;white-space:nowrap}
+    .hero-cta-group .contact-btn svg{width:19px;height:19px;flex:none}
+    .hero-cta-group .btn:focus-visible,.hero-service-link:focus-visible{outline:2px solid var(--gold-soft);outline-offset:4px}
+    .hero-service-link{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding-inline:.65rem;text-decoration:underline;text-underline-offset:.28em;color:var(--white);font-weight:600}
+    .hero-service-link:hover{color:var(--gold-soft)}
     .hero-meta-bar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.18)}
     .hero-meta-item{display:flex;flex-direction:column;gap:.25rem}
     .meta-label{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-soft)}
@@ -306,8 +311,9 @@
       .brand-logo{width:44px;height:44px}
       .brand-ar{font-size:1rem}
       .hero-title{font-size:2rem}
-      .hero-cta-group{flex-direction:column}
-      .hero-cta-group .btn{width:100%}
+      .hero-cta-group{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;margin-bottom:2rem}
+      .hero-cta-group .contact-btn{padding-inline:.55rem}
+      .hero-service-link{grid-column:1/-1;justify-self:start;padding-inline:0}
       .service-details-grid,.service-points,.form-row{grid-template-columns:1fr}
       .process-timeline{grid-template-columns:1fr}
       .editorial-gallery{grid-template-columns:1fr}
@@ -393,8 +399,16 @@
 <p class="hero-subtitle reveal" data-i18n="hero.subtitle">
           حلول متكاملة لعزل الأسطح والخزانات، عزل الفوم، كشف التسربات والترميم، باهتمام يبدأ من التشخيص وينتهي بجودة التنفيذ.
         </p>
-<div class="hero-cta-group reveal">
-<a class="btn btn-outline-light" data-i18n="hero.ctaSecondary" href="#services">اكتشف خدماتنا</a>
+<div class="hero-cta-group">
+<a class="btn btn-gold contact-btn" href="tel:+966544404693">
+<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 18 18 0 0 1-7.8-2.8 18 18 0 0 1-5.5-5.5 18 18 0 0 1-2.8-7.9A2 2 0 0 1 5.7 3h3a2 2 0 0 1 2 1.7l.6 3a2 2 0 0 1-.5 2.1l-1.3 1.3a14 14 0 0 0 5.5 5.5l1.3-1.3a2 2 0 0 1 2.1-.5l3 .6a2 2 0 0 1 .6 1.5Z"/></svg>
+<span data-i18n="hero.ctaCall">اتصل بنا</span>
+</a>
+<a class="btn btn-outline-light contact-btn" href="https://wa.me/966544404693">
+<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.9 8.9 0 0 1-9 9 9 9 0 0 1-4.1-1L3 21l1.5-4.6A9 9 0 1 1 21 11.5Z"/><path d="M9 8.5c-.8 1 .4 3 1.9 4.5s3.5 2.6 4.5 1.9l.7-.7-2.1-1.3-.8.6a6.3 6.3 0 0 1-2.7-2.7l.6-.8L9.8 8l-.8.5Z"/></svg>
+<span data-i18n="hero.ctaWhatsApp">واتساب</span>
+</a>
+<a class="hero-service-link" data-i18n="hero.ctaSecondary" href="#services">اكتشف خدماتنا</a>
 </div>
 <div class="hero-meta-bar reveal">
 <div class="hero-meta-item">
@@ -810,7 +824,7 @@
         a11y:{skip:"تخطى إلى المحتوى الرئيسي"},
         brand:{nameAr:"بنيان العزل",nameEn:"BUNYAN AL AZL"},
         nav:{services:"الخدمات",why:"لماذا بنيان",process:"رحلة العمل",projects:"معرض الصور",faq:"الأسئلة الشائعة"},
-        hero:{eyebrow:"هندسة العزل المائي والحراري للمباني",title:"حماية تبدأ من الأساس… وراحة تدوم.",subtitle:"حلول متكاملة لعزل الأسطح والخزانات، عزل الفوم، كشف التسربات والترميم، باهتمام يبدأ من التشخيص وينتهي بجودة التنفيذ.",ctaSecondary:"اكتشف خدماتنا",meta1Label:"منهجية العمل",meta1Value:"تشخيص دقيق قبل التنفيذ",meta2Label:"مجالات التخصص",meta2Value:"أسطح • خزانات • فوم • تسربات • ترميم"},
+        hero:{eyebrow:"هندسة العزل المائي والحراري للمباني",title:"حماية تبدأ من الأساس… وراحة تدوم.",subtitle:"حلول متكاملة لعزل الأسطح والخزانات، عزل الفوم، كشف التسربات والترميم، باهتمام يبدأ من التشخيص وينتهي بجودة التنفيذ.",ctaCall:"اتصل بنا",ctaWhatsApp:"واتساب",ctaSecondary:"اكتشف خدماتنا",meta1Label:"منهجية العمل",meta1Value:"تشخيص دقيق قبل التنفيذ",meta2Label:"مجالات التخصص",meta2Value:"أسطح • خزانات • فوم • تسربات • ترميم"},
         services:{tag:"الخدمات",heading:"أنظمة عزل متخصصة لكل تفصيلة في المبنى",lead:"نتعامل مع كل خدمة كمنظومة هندسية متكاملة تبدأ بفحص السطح أو الخزان أو موضع التسرب، ثم اختيار النظام المناسب وضمان جودة التحضير والتنفيذ."},
         service:{
           roof:{kicker:"العزل المائي والحراري",title:"عزل الأسطح",desc:"حماية شاملة لأسطح المباني من تسربات مياه الأمطار والعوامل الجوية وأشعة الشمس المباشرة، مع اختيار نظام العزل المناسب لطبيعة السطح.",problemTitle:"المشكلة التي نعالجها",problem:"تسرب المياه عبر الشقوق والفواصل، ارتفاع حرارة الأدوار العليا، وتلف طبقات اللياسة والعزل القديمة.",solutionTitle:"الحل الهندسي",solution:"تهيئة السطح ومعالجة الميول والشقوق، ثم تطبيق نظام العزل المائي والحراري المناسب مع طبقة حماية نهائية.",p1:"الحماية المائية من الرطوبة والأمطار",p2:"تقليل انتقال الحرارة إلى الأدوار السفلية",p3:"تحضير وتنظيف ومعالجة السطح قبل التطبيق",p4:"اختيار نظام العزل الملائم لنوع السطح"},
@@ -830,7 +844,7 @@
         a11y:{skip:"Skip to main content"},
         brand:{nameAr:"BUNYAN AL AZL",nameEn:"BUNYAN AL AZL"},
         nav:{services:"Services",why:"Why Bunyan",process:"Our Process",projects:"Gallery",faq:"FAQ"},
-        hero:{eyebrow:"Waterproofing & Thermal Building Engineering",title:"Protection That Starts at the Foundation. Peace of Mind That Lasts.",subtitle:"Integrated solutions for roof and tank insulation, foam insulation, leak detection, and restoration—with care that starts from diagnosis and ends in quality execution.",ctaSecondary:"Explore Services",meta1Label:"Methodology",meta1Value:"Accurate diagnosis before execution",meta2Label:"Specializations",meta2Value:"Roofs • Tanks • Foam • Leaks • Restoration"},
+        hero:{eyebrow:"Waterproofing & Thermal Building Engineering",title:"Protection That Starts at the Foundation. Peace of Mind That Lasts.",subtitle:"Integrated solutions for roof and tank insulation, foam insulation, leak detection, and restoration—with care that starts from diagnosis and ends in quality execution.",ctaCall:"Call us",ctaWhatsApp:"WhatsApp",ctaSecondary:"Explore Services",meta1Label:"Methodology",meta1Value:"Accurate diagnosis before execution",meta2Label:"Specializations",meta2Value:"Roofs • Tanks • Foam • Leaks • Restoration"},
         services:{tag:"Services",heading:"Specialized Insulation Systems for Every Building Detail",lead:"We treat each service as an integrated engineering system starting with inspecting the roof, tank, or leak source, selecting the right system, and ensuring preparation and execution quality."},
         service:{
           roof:{kicker:"Waterproofing & Thermal Protection",title:"Roof Insulation",desc:"Comprehensive protection for building rooftops against rainwater infiltration, weather exposure, and direct sunlight, selecting the appropriate system for each roof.",problemTitle:"The Problem We Solve",problem:"Water seepage through cracks and joints, elevated heat transfer to upper floors, and deterioration of old plaster and insulation layers.",solutionTitle:"Our Engineering Solution",solution:"Surface preparation, slope and crack treatment, followed by applying the suitable waterproofing and thermal insulation system with a protective finishing layer.",p1:"Water protection against moisture and rain",p2:"Reducing heat transfer to lower floors",p3:"Cleaning and preparing the surface prior to application",p4:"Selecting the right system for the roof type"},
