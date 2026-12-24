@@ -57,26 +57,50 @@ bunyan_home: true
 <link href="/bunyan-site.css" rel="stylesheet"/>
 <script src="/bunyan-inner.js" defer></script>
 <style>
-/* Homepage entrances only; shared pages keep their own motion. */
+/* Homepage only: the English wordmark sits beside the original logo. */
+.home-page #siteHeader .brand-ar { display:none; }
+.home-page #siteHeader .brand-link { align-items:center; }
+.home-page #siteHeader .brand-en {
+  color:var(--green-deep);
+  font-size:clamp(.95rem, 3.55vw, 1.35rem);
+  font-weight:800;
+  letter-spacing:.035em;
+  line-height:1.08;
+  white-space:nowrap;
+}
 @keyframes home-enter-side {
-  from { opacity:.55; translate:var(--home-travel, 0) 0; }
+  from { opacity:0; translate:var(--home-travel, 0) 0; }
+  to { opacity:1; translate:0 0; }
+}
+@keyframes home-enter-up {
+  from { opacity:0; translate:0 14px; }
   to { opacity:1; translate:0 0; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .home-page #siteHeader {
-    --home-travel:clamp(50px,11vw,150px);
-    animation:home-enter-side 820ms cubic-bezier(.22,1,.36,1) backwards;
+    --home-travel:12px;
+    animation:home-enter-side 740ms cubic-bezier(.22,1,.36,1) backwards;
   }
-  .home-page .home-from-right { --home-travel:clamp(26px,6vw,90px); }
-  .home-page .home-from-left { --home-travel:clamp(-90px,-6vw,-26px); }
+  .home-page .home-from-right { --home-travel:clamp(8px,2vw,16px); }
+  .home-page .home-from-left { --home-travel:clamp(-16px,-2vw,-8px); }
   .home-page .home-hero-in {
-    animation:home-enter-side 920ms cubic-bezier(.22,1,.36,1) var(--home-delay,140ms) backwards;
+    animation:home-enter-side 720ms cubic-bezier(.22,1,.36,1) var(--home-delay,110ms) backwards;
   }
-  .home-page .hero-title { --home-delay:220ms; }
-  .home-page .hero-subtitle { --home-delay:345ms; }
-  .home-page .hero-cta-group { --home-delay:460ms; }
-  .home-page .hero-meta-bar { --home-delay:530ms; }
-  .home-page .home-side-visible { animation:home-enter-side 680ms cubic-bezier(.22,1,.36,1); }
+  .home-page .hero-title { --home-delay:185ms; }
+  .home-page .hero-subtitle { --home-delay:265ms; }
+  .home-page .home-cta-call { --home-delay:345ms; }
+  .home-page .home-cta-wa { --home-delay:420ms; }
+  .home-page .hero-service-link { --home-delay:495ms; }
+  .home-page .hero-meta-item:first-child { --home-delay:570ms; }
+  .home-page .hero-meta-item:last-child { --home-delay:645ms; }
+  .home-page .fixed-contact { animation:home-enter-up 700ms cubic-bezier(.22,1,.36,1) 245ms backwards; }
+  .home-page .home-side-pending { opacity:0; }
+  .home-page .home-side-visible { animation:home-enter-side 680ms cubic-bezier(.22,1,.36,1) backwards; }
+  .home-page .home-side-pending:focus-within, .home-page .home-hero-in:focus-visible, .home-page .fixed-contact:focus-within {
+    animation:none;
+    opacity:1;
+    translate:0 0;
+  }
 }
 .home-page #langSwitch[aria-disabled="true"] { cursor:progress; }
 </style>
@@ -101,23 +125,23 @@ bunyan_home: true
 <p class="hero-subtitle home-hero-in home-from-left" data-i18n="hero.subtitle">
           حلول متكاملة لعزل الأسطح والخزانات، عزل الفوم، كشف التسربات والترميم، باهتمام يبدأ من التشخيص وينتهي بجودة التنفيذ.
         </p>
-<div class="hero-cta-group home-hero-in home-from-right">
-<a class="btn btn-gold contact-btn" href="tel:+966544404693">
+<div class="hero-cta-group">
+<a class="btn btn-gold contact-btn home-hero-in home-cta-call home-from-right" href="tel:+966544404693">
 <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 18 18 0 0 1-7.8-2.8 18 18 0 0 1-5.5-5.5 18 18 0 0 1-2.8-7.9A2 2 0 0 1 5.7 3h3a2 2 0 0 1 2 1.7l.6 3a2 2 0 0 1-.5 2.1l-1.3 1.3a14 14 0 0 0 5.5 5.5l1.3-1.3a2 2 0 0 1 2.1-.5l3 .6a2 2 0 0 1 .6 1.5Z"/></svg>
 <span data-i18n="hero.ctaCall">اتصل بنا</span>
 </a>
-<a class="btn btn-outline-light contact-btn" href="https://wa.me/966544404693">
+<a class="btn btn-outline-light contact-btn home-hero-in home-cta-wa home-from-left" href="https://wa.me/966544404693">
 <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.9 8.9 0 0 1-9 9 9 9 0 0 1-4.1-1L3 21l1.5-4.6A9 9 0 1 1 21 11.5Z"/><path d="M9 8.5c-.8 1 .4 3 1.9 4.5s3.5 2.6 4.5 1.9l.7-.7-2.1-1.3-.8.6a6.3 6.3 0 0 1-2.7-2.7l.6-.8L9.8 8l-.8.5Z"/></svg>
 <span data-i18n="hero.ctaWhatsApp">واتساب</span>
 </a>
-<a class="hero-service-link" data-i18n="hero.ctaSecondary" href="#services">اكتشف خدماتنا</a>
+<a class="hero-service-link home-hero-in home-from-right" data-i18n="hero.ctaSecondary" href="#services">اكتشف خدماتنا</a>
 </div>
-<div class="hero-meta-bar home-hero-in home-from-left">
-<div class="hero-meta-item">
+<div class="hero-meta-bar">
+<div class="hero-meta-item home-hero-in home-from-right">
 <span class="meta-label" data-i18n="hero.meta1Label">منهجية العمل</span>
 <span class="meta-value" data-i18n="hero.meta1Value">تشخيص دقيق قبل التنفيذ</span>
 </div>
-<div class="hero-meta-item">
+<div class="hero-meta-item home-hero-in home-from-left">
 <span class="meta-label" data-i18n="hero.meta2Label">مجالات التخصص</span>
 <span class="meta-value" data-i18n="hero.meta2Value">أسطح • خزانات • فوم • تسربات • ترميم</span>
 </div>
@@ -662,16 +686,20 @@ bunyan_home: true
        ========================================================= */
     function initAnimations() {
       if (reduceMotion.matches || !("IntersectionObserver" in window)) return;
-      var blocks = document.querySelectorAll(".service-block .service-content, .service-block .service-media, .service-showcase-head, .service-showcase-body, .section-header, .home-scroll");
+      var blocks = document.querySelectorAll(".service-block, .section-header, .home-scroll");
+      var fromLeft = ["tank", "leak", "restoration"];
       var observer = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
           if (!entry.isIntersecting) return;
+          entry.target.classList.remove("home-side-pending");
           entry.target.classList.add("home-side-visible");
           observer.unobserve(entry.target);
         });
-      }, { threshold:0.12, rootMargin:"0px 0px -18px 0px" });
+      }, { threshold:0.04, rootMargin:"0px 0px -8px 0px" });
       blocks.forEach(function (element, i) {
-        element.classList.add(i % 2 === 0 ? "home-from-right" : "home-from-left");
+        var key = element.dataset.serviceKey;
+        var left = key ? fromLeft.indexOf(key) >= 0 : i % 2 !== 0;
+        element.classList.add(left ? "home-from-left" : "home-from-right", "home-side-pending");
         observer.observe(element);
       });
     }
