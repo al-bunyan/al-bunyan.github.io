@@ -82,7 +82,7 @@ ${fonts}
 {% include_relative _bunyan-header.html %}
 <main id="main-content" class="motion-main">
 <article>
-<header class="inner-hero"><div class="container"><div class="crumb"><a href="/">الرئيسية</a><span aria-hidden="true">‹</span><a href="/articles.html">المقالات</a></div>
+<header class="inner-hero page-hero"><div class="container page-hero-copy"><div class="crumb"><a href="/">الرئيسية</a><span aria-hidden="true">‹</span><a href="/articles.html">المقالات</a></div>
 <div class="article-kicker"><span>${esc(topic.name)}</span><time datetime="${date}">${date}</time><span>${brand}</span></div>
 <h1>${esc(title)}</h1>${article.summary ? `<p class="inner-lead">${esc(article.summary)}</p>` : ''}</div></header>
 <div class="inner-content inner-shell"><div class="container article-list"><div class="article-prose">

@@ -431,3 +431,6 @@
 
 .service-extra{margin-block-start:2rem}
 @media(prefers-reduced-motion:reduce){.page-hero::before,.page-hero-copy>*,.page-hero-media img,.motion-enter,.nav-menu[open] .nav-pop,.question-card[open] p{animation:none!important}}
+
+/* Prevent the legacy global section spacing from doubling the gap inside a page. */
+.page-block{padding-block:0;min-width:0}
