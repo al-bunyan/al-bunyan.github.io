@@ -17,6 +17,9 @@
   if (toggle && drawer) {
     toggle.addEventListener('click', () => setDrawer(toggle.getAttribute('aria-expanded') !== 'true'));
     drawer.addEventListener('click', e => { if (e.target.closest('a')) setDrawer(false); });
+    document.addEventListener('click', e => {
+      if (drawer.classList.contains('open') && !drawer.contains(e.target) && !toggle.contains(e.target)) setDrawer(false);
+    });
     addEventListener('resize', () => { if (getComputedStyle(toggle).display === 'none') setDrawer(false); });
   }
   menus.forEach(menu => menu.addEventListener('toggle', () => { if (menu.open) menus.filter(other => other !== menu).forEach(other => { other.open = false; }); }));

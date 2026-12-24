@@ -57,23 +57,8 @@ bunyan_home: true
 <link href="/bunyan-site.css" rel="stylesheet"/>
 <script src="/bunyan-inner.js" defer></script>
 <style>
-/* Homepage only: the English wordmark sits beside the original logo. */
-.home-page #siteHeader .brand-ar { display:none; }
-.home-page #siteHeader .brand-link { align-items:center; }
-.home-page #siteHeader .brand-en {
-  color:var(--green-deep);
-  font-size:clamp(.95rem, 3.55vw, 1.35rem);
-  font-weight:800;
-  letter-spacing:.035em;
-  line-height:1.08;
-  white-space:nowrap;
-}
 @keyframes home-enter-side {
   from { opacity:0; translate:var(--home-travel, 0) 0; }
-  to { opacity:1; translate:0 0; }
-}
-@keyframes home-enter-up {
-  from { opacity:0; translate:0 14px; }
   to { opacity:1; translate:0 0; }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -93,10 +78,9 @@ bunyan_home: true
   .home-page .hero-service-link { --home-delay:495ms; }
   .home-page .hero-meta-item:first-child { --home-delay:570ms; }
   .home-page .hero-meta-item:last-child { --home-delay:645ms; }
-  .home-page .fixed-contact { animation:home-enter-up 700ms cubic-bezier(.22,1,.36,1) 245ms backwards; }
   .home-page .home-side-pending { opacity:0; }
   .home-page .home-side-visible { animation:home-enter-side 680ms cubic-bezier(.22,1,.36,1) backwards; }
-  .home-page .home-side-pending:focus-within, .home-page .home-hero-in:focus-visible, .home-page .fixed-contact:focus-within {
+  .home-page .home-side-pending:focus-within, .home-page .home-hero-in:focus-visible {
     animation:none;
     opacity:1;
     translate:0 0;
@@ -545,7 +529,7 @@ bunyan_home: true
         process:{tag:"رحلة العمل",heading:"منهجية عمل من خمس خطوات واضحة",s1Title:"استقبال الطلب",s1Desc:"التواصل معنا وتزويدنا بتفاصيل الموقع ونوع الخدمة المطلوبة.",s2Title:"المعاينة والتشخيص",s2Desc:"زيارة الموقع وفحص السطح أو الخزان أو مواضع التسرب بدقة.",s3Title:"تحديد الحل المناسب",s3Desc:"اقتراح نظام العزل أو الترميم الأنسب مع توضيح نطاق العمل.",s4Title:"التنفيذ",s4Desc:"بدء الأعمال وفق خطوات تحضير وتطبيق احترافية.",s5Title:"المراجعة والتسليم",s5Desc:"مراجعة جودة التنفيذ والتسليم حسب نطاق الخدمة المتفق عليه."},
         projects:{tag:"معرض الصور",heading:"معرض الأنظمة والتطبيقات",cat1:"عزل مائي وحراري",item1:"أنظمة عزل الأسطح",cat2:"بولي يوريثان",item2:"تطبيقات عزل الفوم",cat3:"خزانات المياه",item3:"حماية الخزانات الداخلية والخارجية",cat4:"ترميم ومعالجة",item4:"إصلاح التشققات والتشطيب"},
         faq:{tag:"الأسئلة الشائعة",heading:"إجابات واضحة حول خدماتنا وطريقة العمل",q1:"كيف يتم اختيار نظام عزل الأسطح المناسب؟",a1:"يعتمد الاختيار على نوع السطح وحالته ودرجة تعرضه للحرارة والرطوبة؛ نقوم بالمعاينة أولاً ثم نوصي بالنظام الأنسب مثل الفوم أو الأنظمة السائلة/اللفائف حسب الحالة.",q2:"هل يمكن عزل الخزانات من الداخل والخارج؟",a2:"نعم، يتم تقييم حالة الخزان أولاً ثم تحديد ما إذا كان العزل الداخلي أو الخارجي أو كليهما هو الحل الأنسب مع اختيار مواد ملائمة.",q3:"ما هي مزايا عزل الفوم مقارنة بالطرق التقليدية؟",a3:"يوفر الفوم تغطية متجانسة بدون فواصل ويلتصق بالأسطح غير المنتظمة، مما يمنح أداءً حرارياً ممتازاً وحماية مائية عند تطبيق المنظومة المناسبة.",q4:"كيف يتم كشف مصدر التسرب بدقة؟",a4:"نبدأ بفحص مرئي منظم للمناطق المشتبه بها وتتبع آثار الرطوبة ومسارات المياه، ثم نحدد الإجراءات المناسبة لتشخيص المصدر بدقة قبل الإصلاح.",q5:"متى أحتاج إلى خدمات الترميم؟",a5:"عند ظهور تشققات في الخرسانة أو تقشر في اللياسة أو تدهور أسطح المباني بسبب الرطوبة أو الإهمال، حيث يتم تقييم الضرر وإصلاحه وإعادة التشطيب.",q7:"ما هي المعلومات المطلوبة لتقدير نطاق العمل؟",a7:"نوع الخدمة، المدينة أو الحي، وصف المشكلة أو مساحة السطح التقريبية، وأي صور متاحة للموقع تساعدنا في فهم الحالة قبل المعاينة.",q8:"هل تشمل الخدمة مراجعة ما بعد التنفيذ؟",a8:"تتم مراجعة الأعمال عند التسليم وفق نطاق الخدمة المتفق عليه، وأي متابعة إضافية يتم تحديدها بوضوح ضمن اتفاق العمل."},
-        footer:{copy:"© جميع الحقوق محفوظة — بنيان العزل."}
+        footer:{copy:"بنيان العزل. جميع الحقوق محفوظة.",contact:"تواصل معنا",prompt:"كيف نقدر نساعدك في مشروعك؟",description:"حلول العزل المائي والحراري، وكشف التسربات والترميم في الرياض.",explore:"روابط الموقع",location:"الرياض، المملكة العربية السعودية",top:"العودة للأعلى"}
       },
       en: {
         meta:{title:"BUNYAN AL AZL | Roof, Tank, Foam Insulation & Leak Detection",description:"BUNYAN AL AZL — Professional insulation, waterproofing, leak detection, and building restoration services. Accurate diagnosis and quality execution."},
@@ -565,7 +549,7 @@ bunyan_home: true
         process:{tag:"Our Process",heading:"A Clear Five-Step Engineering Workflow",s1Title:"Initial Request",s1Desc:"Contact us and share your site details and required service.",s2Title:"Inspection & Diagnosis",s2Desc:"On-site visit to accurately inspect the roof, tank, or leak location.",s3Title:"Solution Selection",s3Desc:"Recommending the most suitable insulation or restoration system and defining scope.",s4Title:"Professional Execution",s4Desc:"Carrying out works with disciplined preparation and application steps.",s5Title:"Final Review",s5Desc:"Reviewing execution quality and handover within the agreed scope of service."},
         projects:{tag:"Gallery",heading:"Gallery of Systems & Applications",cat1:"Waterproofing & Thermal",item1:"Roof Insulation Systems",cat2:"Polyurethane",item2:"Foam Insulation Applications",cat3:"Water Tanks",item3:"Internal & External Tank Protection",cat4:"Restoration & Repair",item4:"Crack Repair & Finishing"},
         faq:{tag:"FAQ",heading:"Clear Answers About Our Services & Workflow",q1:"How is the right roof insulation system chosen?",a1:"Selection depends on roof type, condition, and exposure to heat and moisture. We inspect first, then recommend the most suitable system such as foam or liquid/membrane systems as appropriate.",q2:"Can water tanks be insulated internally and externally?",a2:"Yes, tank condition is assessed first to determine whether internal, external, or both applications are best suited with compatible materials.",q3:"What are the advantages of foam insulation compared to traditional methods?",a3:"Foam provides seamless coverage without joints and adheres to irregular surfaces, offering strong thermal performance and water protection when applied as a complete system.",q4:"How is the leak source accurately detected?",a4:"We begin with a structured visual inspection of suspected areas and trace moisture paths before determining the appropriate diagnostic steps prior to repair.",q5:"When do I need building restoration services?",a5:"When concrete cracks, plaster peeling, or surface deterioration appear due to moisture or neglect; damage is assessed, repaired, and refinished.",q7:"What information is needed to estimate the scope of work?",a7:"Service type, city or district, problem description or approximate roof area, and any available site photos to help us understand the condition before inspection.",q8:"Does the service include post-execution review?",a8:"Works are reviewed at handover within the agreed scope of service, and any additional follow-up is clearly defined in the work agreement."},
-        footer:{copy:"© All rights reserved — BUNYAN AL AZL."}
+        footer:{copy:"BUNYAN AL AZL. All rights reserved.",contact:"Contact",prompt:"How can we help with your project?",description:"Waterproofing, thermal insulation, leak detection and restoration in Riyadh.",explore:"Explore",location:"Riyadh, Saudi Arabia",top:"Back to top"}
       }
     };
 
@@ -597,6 +581,10 @@ bunyan_home: true
         if (val) el.setAttribute("content", val);
       });
 
+      [["langFixedContact", "التواصل السريع", "Quick contact"], ["mainNav", "التنقل الرئيسي", "Main navigation"], ["mobileDrawer", "روابط القائمة", "Menu links"], ["mobileToggle", "القائمة", "Menu"]].forEach(function (item) {
+        var node = document.getElementById(item[0]);
+        if (node) node.setAttribute("aria-label", lang === "ar" ? item[1] : item[2]);
+      });
       var switchBtn = document.getElementById("langSwitch");
       if (switchBtn) {
         switchBtn.querySelector(".lang-active").textContent = lang === "ar" ? "EN" : "AR";
