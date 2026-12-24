@@ -1,0 +1,55 @@
+<header class="site-header" id="siteHeader">
+<div class="container header-inner">
+<a aria-label="BUNYAN AL AZL" class="brand-link" href="/">
+<img alt="شعار بنيان العزل" class="brand-logo" height="64" id="brandLogo" src="/logo.png" width="64"/>
+<div class="brand-text">
+<span class="brand-ar" data-i18n="brand.nameAr">بنيان العزل</span>
+<span class="brand-en" data-i18n="brand.nameEn">BUNYAN AL AZL</span>
+</div>
+</a>
+<nav aria-label="التنقل الرئيسي" class="main-nav" id="mainNav">
+<ul class="nav-list">
+<li><a class="nav-link" data-i18n="nav.home" href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>الرئيسية</a></li>
+<li><details class="nav-menu"><summary class="nav-link"><span data-i18n="nav.services">الخدمات</span><span class="nav-caret" aria-hidden="true"></span></summary><ul class="nav-pop"><li><a class="nav-pop-link" data-i18n="nav.allServices" href="/services.html"{% if page.url == '/services.html' %} aria-current="page"{% endif %}>كل الخدمات</a></li>
+<li><a class="nav-pop-link" data-i18n="nav.roof" href="/roof-insulation.html"{% if page.url == '/roof-insulation.html' %} aria-current="page"{% endif %}>عزل الأسطح</a></li>
+<li><a class="nav-pop-link" data-i18n="nav.foam" href="/foam-insulation.html"{% if page.url == '/foam-insulation.html' %} aria-current="page"{% endif %}>عزل الفوم</a></li>
+<li><a class="nav-pop-link" data-i18n="nav.tank" href="/tank-insulation.html"{% if page.url == '/tank-insulation.html' %} aria-current="page"{% endif %}>عزل الخزانات</a></li>
+<li><a class="nav-pop-link" data-i18n="nav.leak" href="/leak-detection.html"{% if page.url == '/leak-detection.html' %} aria-current="page"{% endif %}>كشف التسربات</a></li>
+<li><a class="nav-pop-link" data-i18n="nav.restoration" href="/restoration.html"{% if page.url == '/restoration.html' %} aria-current="page"{% endif %}>الترميم</a></li></ul></details></li>
+<li><details class="nav-menu"><summary class="nav-link"><span data-i18n="nav.aboutMenu">عن بنيان</span><span class="nav-caret" aria-hidden="true"></span></summary><ul class="nav-pop"><li><a class="nav-pop-link" data-i18n="nav.why" href="/about.html"{% if page.url == '/about.html' %} aria-current="page"{% endif %}>لماذا بنيان</a></li>
+<li><a class="nav-pop-link" data-i18n="nav.process" href="/process.html"{% if page.url == '/process.html' %} aria-current="page"{% endif %}>رحلة العمل</a></li>
+<li><a class="nav-pop-link" data-i18n="nav.faq" href="/faq.html"{% if page.url == '/faq.html' %} aria-current="page"{% endif %}>الأسئلة الشائعة</a></li></ul></details></li>
+<li><a class="nav-link" data-i18n="nav.projects" href="/gallery.html"{% if page.url == '/gallery.html' %} aria-current="page"{% endif %}>معرض الصور</a></li>
+<li><a class="nav-link" data-i18n="nav.articles" href="/articles.html"{% if page.url == '/articles.html' %} aria-current="page"{% endif %}>المقالات</a></li>
+</ul>
+</nav>
+<div class="header-actions">
+{% if page.bunyan_home %}
+<button aria-label="تبديل اللغة" class="lang-switch" id="langSwitch" type="button">
+<span class="lang-active">EN</span>
+</button>
+{% endif %}
+<button aria-controls="mobileDrawer" aria-expanded="false" aria-label="القائمة" class="mobile-toggle" id="mobileToggle" type="button">
+<span></span><span></span><span></span>
+</button>
+</div>
+</div>
+</header>
+<nav aria-label="روابط القائمة" aria-hidden="true" inert class="mobile-drawer" id="mobileDrawer">
+<div class="mobile-drawer-inner">
+<ul class="mobile-nav-list">
+<li><a class="mobile-link" data-i18n="nav.home" href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>الرئيسية</a></li>
+<li><a class="mobile-link" data-i18n="nav.services" href="/services.html"{% if page.url == '/services.html' %} aria-current="page"{% endif %}>الخدمات</a></li>
+<li><a class="mobile-link" data-i18n="nav.roof" href="/roof-insulation.html"{% if page.url == '/roof-insulation.html' %} aria-current="page"{% endif %}>عزل الأسطح</a></li>
+<li><a class="mobile-link" data-i18n="nav.foam" href="/foam-insulation.html"{% if page.url == '/foam-insulation.html' %} aria-current="page"{% endif %}>عزل الفوم</a></li>
+<li><a class="mobile-link" data-i18n="nav.tank" href="/tank-insulation.html"{% if page.url == '/tank-insulation.html' %} aria-current="page"{% endif %}>عزل الخزانات</a></li>
+<li><a class="mobile-link" data-i18n="nav.leak" href="/leak-detection.html"{% if page.url == '/leak-detection.html' %} aria-current="page"{% endif %}>كشف التسربات</a></li>
+<li><a class="mobile-link" data-i18n="nav.restoration" href="/restoration.html"{% if page.url == '/restoration.html' %} aria-current="page"{% endif %}>الترميم</a></li>
+<li><a class="mobile-link" data-i18n="nav.why" href="/about.html"{% if page.url == '/about.html' %} aria-current="page"{% endif %}>لماذا بنيان</a></li>
+<li><a class="mobile-link" data-i18n="nav.process" href="/process.html"{% if page.url == '/process.html' %} aria-current="page"{% endif %}>رحلة العمل</a></li>
+<li><a class="mobile-link" data-i18n="nav.projects" href="/gallery.html"{% if page.url == '/gallery.html' %} aria-current="page"{% endif %}>معرض الصور</a></li>
+<li><a class="mobile-link" data-i18n="nav.faq" href="/faq.html"{% if page.url == '/faq.html' %} aria-current="page"{% endif %}>الأسئلة الشائعة</a></li>
+<li><a class="mobile-link" data-i18n="nav.articles" href="/articles.html"{% if page.url == '/articles.html' %} aria-current="page"{% endif %}>المقالات</a></li>
+</ul>
+</div>
+</nav>

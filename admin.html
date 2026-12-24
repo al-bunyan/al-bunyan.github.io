@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html class="lang-ar" dir="rtl" lang="ar">
 <head>
@@ -16,48 +19,7 @@
 </head>
 <body>
 <a class="skip-link" href="#main-content">تخطى إلى المحتوى الرئيسي</a>
-<header class="site-header" id="siteHeader">
-<div class="container header-inner">
-<a aria-label="BUNYAN AL AZL" class="brand-link" href="/#hero">
-<img alt="شعار بنيان العزل" class="brand-logo" height="64" id="brandLogo" src="logo.png" width="64"/>
-<div class="brand-text">
-<span class="brand-ar" data-i18n="brand.nameAr">بنيان العزل</span>
-<span class="brand-en" data-i18n="brand.nameEn">BUNYAN AL AZL</span>
-</div>
-</a>
-<nav aria-label="التنقل الرئيسي" class="main-nav" id="mainNav">
-<ul class="nav-list">
-<li><a class="nav-link" data-i18n="nav.services" href="/#services">الخدمات</a></li>
-<li><a class="nav-link" data-i18n="nav.why" href="/#why-bunyan">لماذا بنيان</a></li>
-<li><a class="nav-link" data-i18n="nav.process" href="/#process">رحلة العمل</a></li>
-<li><a class="nav-link" data-i18n="nav.projects" href="/#projects">معرض الصور</a></li>
-<li><a class="nav-link" data-i18n="nav.faq" href="/#faq">الأسئلة الشائعة</a></li>
-<li><a class="nav-link" data-i18n="nav.leak" href="/leak-detection.html">كشف التسربات</a></li>
-<li><a class="nav-link" data-i18n="nav.tank" href="/tank-insulation.html">عزل الخزانات</a></li>
-<li><a class="nav-link" data-i18n="nav.articles" href="/articles.html">المقالات</a></li>
-</ul>
-</nav>
-<div class="header-actions">
-<button aria-controls="mobileDrawer" aria-expanded="false" aria-label="القائمة" class="mobile-toggle" id="mobileToggle" type="button">
-<span></span><span></span><span></span>
-</button>
-</div>
-</div>
-</header>
-<div aria-hidden="true" class="mobile-drawer" id="mobileDrawer">
-<div class="mobile-drawer-inner">
-<ul class="mobile-nav-list">
-<li><a class="mobile-link" data-i18n="nav.services" href="/#services">الخدمات</a></li>
-<li><a class="mobile-link" data-i18n="nav.why" href="/#why-bunyan">لماذا بنيان</a></li>
-<li><a class="mobile-link" data-i18n="nav.process" href="/#process">رحلة العمل</a></li>
-<li><a class="mobile-link" data-i18n="nav.projects" href="/#projects">معرض الصور</a></li>
-<li><a class="mobile-link" data-i18n="nav.faq" href="/#faq">الأسئلة الشائعة</a></li>
-<li><a class="mobile-link" data-i18n="nav.leak" href="/leak-detection.html">كشف التسربات</a></li>
-<li><a class="mobile-link" data-i18n="nav.tank" href="/tank-insulation.html">عزل الخزانات</a></li>
-<li><a class="mobile-link" data-i18n="nav.articles" href="/articles.html">المقالات</a></li>
-</ul>
-</div>
-</div>
+{% include_relative _bunyan-header.html %}
 <main id="main-content">
 <section class="inner-hero"><div class="container"><div class="crumb"><a href="/">الرئيسية</a><span aria-hidden="true">‹</span><span>لوحة المقالات</span></div><h1>لوحة المقالات</h1><p class="inner-lead">اكتب مقالاً جديداً، راجعه، ثم انشره على موقع بنيان العزل.</p></div></section>
 <section class="inner-content inner-shell"><div class="container article-list">
@@ -67,8 +29,9 @@
 <div class="inner-card">
 <form class="article-form" id="article-form" method="post">
 <div><label for="article-title">عنوان المقال</label><input id="article-title" name="title" maxlength="120" required placeholder="مثال: متى نحتاج إلى فحص الخزان؟"></div>
-<div><label for="article-summary">ملخص قصير (اختياري)</label><textarea id="article-summary" name="summary" rows="2" maxlength="320"></textarea></div>
-<div><label for="article-body">نص المقال</label><textarea id="article-body" name="body" rows="9" maxlength="30000" required placeholder="اكتب نص المقال هنا. اترك سطراً فارغاً بين الفقرات."></textarea></div>
+<div><label for="article-summary">وصف قصير للمقال (اختياري)</label><textarea id="article-summary" name="summary" rows="2" maxlength="160" aria-describedby="summary-hint"></textarea><p class="quiet" id="summary-hint">اكتب جملة تلخّص فائدة المقال. إذا تركته فارغاً، سنستخدم مقتطفاً من بداية النص.</p></div>
+<div><label for="article-category">موضوع المقال</label><select id="article-category" name="category"><option value="general">عام</option><option value="foam">عزل الأسطح والفوم</option><option value="tank">عزل الخزانات</option><option value="leak">كشف التسربات</option></select></div>
+<div><label for="article-body">نص المقال</label><textarea id="article-body" name="body" rows="9" maxlength="30000" required aria-describedby="body-hint" placeholder="اكتب نص المقال هنا."></textarea><p class="quiet" id="body-hint">اترك سطراً فارغاً بين الفقرات. لإضافة عنوان فرعي، ابدأ السطر بعلامتَي # ومسافة.</p></div>
 <button class="btn btn-primary" type="submit">معاينة المقال</button>
 <p class="quiet" id="article-status" role="status"></p>
 </form>
@@ -76,47 +39,19 @@
 </div>
 <section class="inner-card" id="article-review" hidden aria-labelledby="review-heading">
 <h2 id="review-heading" tabindex="-1">معاينة قبل النشر</h2>
-<div class="article-preview"><h3 id="preview-title"></h3><p id="preview-summary"></p><p class="article-text" id="preview-body"></p></div>
-<div class="editor-actions"><button class="btn btn-primary" type="button" id="article-download">١. نزّل ملف المقال</button><a class="btn btn-service-cta" style="margin-top:0" href="https://github.com/al-bunyan/al-bunyan.github.io/upload/main/_data/articles" target="_blank" rel="noopener noreferrer">٢. افتح صفحة رفع المقال</a></div>
+<div class="article-preview"><h3 id="preview-title"></h3><p id="preview-summary"></p><div class="article-prose" id="preview-body"></div></div>
+<div class="editor-actions"><button class="btn btn-primary" type="button" id="article-download">١. نزّل ملف المقال</button><a class="btn btn-service-cta" style="margin-top:0" href="https://github.com/al-bunyan/al-bunyan.github.io/upload/main" target="_blank" rel="noopener noreferrer">٢. افتح صفحة رفع المقال</a></div>
 <p class="quiet" id="download-status" role="status" style="margin-top:.65rem"></p>
 </section>
 <div class="inner-card"><h2>كيف تنشر المقال؟</h2><ol class="editor-steps">
 <li>بعد المعاينة، اضغط «نزّل ملف المقال» ثم «افتح صفحة رفع المقال».</li>
 <li>لو ظهر تسجيل الدخول، استخدم حساب جيت هاب الذي يدير موقع بنيان.</li>
-<li>اضغط <bdi lang="en">Choose your files</bdi> واختَر ملف المقال الذي نزلته. على الآيفون تلقاه غالباً في «الملفات ← التنزيلات».</li>
-<li>اترك اختيار <bdi lang="en">main</bdi> واضغط <bdi lang="en">Commit changes</bdi>. بعدها يظهر المقال في صفحة المقالات لما يخلص تحديث الموقع.</li></ol>
+<li>اضغط <bdi lang="en">Choose your files</bdi> واختَر ملف المقال HTML الذي نزلته. ارفعه في الصفحة التي فتحها الزر دون تغيير مكان الرفع أو اسم الملف. على الآيفون تلقاه غالباً في «الملفات ← التنزيلات».</li>
+<li>اترك اختيار <bdi lang="en">main</bdi> واضغط <bdi lang="en">Commit changes</bdi>. بعد اكتمال تحديث الموقع، يظهر المقال في صفحة المقالات برابط مستقل ويُضاف إلى خريطة الموقع.</li></ol>
 <p class="quiet" style="margin-top:.8rem"><a class="editor-link" href="/articles.html">افتح صفحة المقالات المنشورة</a></p></div>
 </div></section>
 </main>
-<footer class="site-footer">
-<div class="container footer-inner">
-<div class="footer-brand">
-<img alt="بنيان العزل" class="footer-logo" height="48" src="logo.png" width="48"/>
-<div>
-<strong data-i18n="brand.nameAr">بنيان العزل</strong>
-<span data-i18n="brand.nameEn">BUNYAN AL AZL</span>
-</div>
-</div>
-<div class="footer-links">
-<a data-i18n="nav.services" href="/#services">الخدمات</a>
-<a data-i18n="nav.why" href="/#why-bunyan">لماذا بنيان</a>
-<a data-i18n="nav.process" href="/#process">رحلة العمل</a>
-<a data-i18n="nav.projects" href="/#projects">معرض الصور</a>
-<a data-i18n="nav.faq" href="/#faq">الأسئلة الشائعة</a>
-<a data-i18n="nav.leak" href="/leak-detection.html">كشف التسربات</a>
-<a data-i18n="nav.tank" href="/tank-insulation.html">عزل الخزانات</a>
-<a data-i18n="nav.articles" href="/articles.html">المقالات</a>
-</div>
-<div class="footer-contact">
-
-<p class="footer-copy" data-i18n="footer.copy">© <span id="yearNow"></span> بنيان العزل — جميع الحقوق محفوظة.</p>
-</div>
-</div>
-</footer>
-<nav class="fixed-contact" aria-label="التواصل السريع">
-<a class="fixed-contact-wa" href="https://wa.me/966544404693" data-i18n="hero.ctaWhatsApp">واتساب</a>
-<a class="fixed-contact-call" href="tel:+966544404693" data-i18n="nav.callNow">اتصل الآن</a>
-</nav>
+{% include_relative _bunyan-footer.html %}
 <script src="/bunyan-editor.js" defer></script>
 </body>
 </html>
