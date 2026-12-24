@@ -56,8 +56,32 @@ bunyan_home: true
 <!-- ==================== STYLES ==================== -->
 <link href="/bunyan-site.css" rel="stylesheet"/>
 <script src="/bunyan-inner.js" defer></script>
+<style>
+/* Homepage entrances only; shared pages keep their own motion. */
+@keyframes home-enter-side {
+  from { opacity:.55; translate:var(--home-travel, 0) 0; }
+  to { opacity:1; translate:0 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .home-page #siteHeader {
+    --home-travel:clamp(50px,11vw,150px);
+    animation:home-enter-side 820ms cubic-bezier(.22,1,.36,1) backwards;
+  }
+  .home-page .home-from-right { --home-travel:clamp(26px,6vw,90px); }
+  .home-page .home-from-left { --home-travel:clamp(-90px,-6vw,-26px); }
+  .home-page .home-hero-in {
+    animation:home-enter-side 920ms cubic-bezier(.22,1,.36,1) var(--home-delay,140ms) backwards;
+  }
+  .home-page .hero-title { --home-delay:220ms; }
+  .home-page .hero-subtitle { --home-delay:345ms; }
+  .home-page .hero-cta-group { --home-delay:460ms; }
+  .home-page .hero-meta-bar { --home-delay:530ms; }
+  .home-page .home-side-visible { animation:home-enter-side 680ms cubic-bezier(.22,1,.36,1); }
+}
+.home-page #langSwitch[aria-disabled="true"] { cursor:progress; }
+</style>
 </head>
-<body>
+<body class="home-page">
 <a class="skip-link" data-i18n="a11y.skip" href="#main-content">تخطى إلى المحتوى الرئيسي</a>
 <!-- ==================== HEADER ==================== -->
 {% include_relative _bunyan-header.html %}
@@ -69,15 +93,15 @@ bunyan_home: true
 <div class="hero-overlay"></div>
 </div>
 <div class="container hero-content">
-<div class="hero-eyebrow reveal">
+<div class="hero-eyebrow home-hero-in home-from-left">
 <span class="eyebrow-line"></span>
 <span data-i18n="hero.eyebrow">هندسة العزل المائي والحراري للمباني</span>
 </div>
-<h1 class="hero-title reveal" data-i18n="hero.title">حماية تبدأ من الأساس… وراحة تدوم.</h1>
-<p class="hero-subtitle reveal" data-i18n="hero.subtitle">
+<h1 class="hero-title home-hero-in home-from-right" data-i18n="hero.title">حماية تبدأ من الأساس… وراحة تدوم.</h1>
+<p class="hero-subtitle home-hero-in home-from-left" data-i18n="hero.subtitle">
           حلول متكاملة لعزل الأسطح والخزانات، عزل الفوم، كشف التسربات والترميم، باهتمام يبدأ من التشخيص وينتهي بجودة التنفيذ.
         </p>
-<div class="hero-cta-group">
+<div class="hero-cta-group home-hero-in home-from-right">
 <a class="btn btn-gold contact-btn" href="tel:+966544404693">
 <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 18 18 0 0 1-7.8-2.8 18 18 0 0 1-5.5-5.5 18 18 0 0 1-2.8-7.9A2 2 0 0 1 5.7 3h3a2 2 0 0 1 2 1.7l.6 3a2 2 0 0 1-.5 2.1l-1.3 1.3a14 14 0 0 0 5.5 5.5l1.3-1.3a2 2 0 0 1 2.1-.5l3 .6a2 2 0 0 1 .6 1.5Z"/></svg>
 <span data-i18n="hero.ctaCall">اتصل بنا</span>
@@ -88,7 +112,7 @@ bunyan_home: true
 </a>
 <a class="hero-service-link" data-i18n="hero.ctaSecondary" href="#services">اكتشف خدماتنا</a>
 </div>
-<div class="hero-meta-bar reveal">
+<div class="hero-meta-bar home-hero-in home-from-left">
 <div class="hero-meta-item">
 <span class="meta-label" data-i18n="hero.meta1Label">منهجية العمل</span>
 <span class="meta-value" data-i18n="hero.meta1Value">تشخيص دقيق قبل التنفيذ</span>
@@ -322,27 +346,27 @@ bunyan_home: true
 <h2 class="section-title" data-i18n="process.heading">منهجية عمل من خمس خطوات واضحة</h2>
 </div>
 <div class="process-timeline">
-<div class="process-step reveal">
+<div class="process-step home-scroll">
 <span class="step-num">01</span>
 <h3 data-i18n="process.s1Title">استقبال الطلب</h3>
 <p data-i18n="process.s1Desc">التواصل معنا وتزويدنا بتفاصيل الموقع ونوع الخدمة المطلوبة.</p>
 </div>
-<div class="process-step reveal">
+<div class="process-step home-scroll">
 <span class="step-num">02</span>
 <h3 data-i18n="process.s2Title">المعاينة والتشخيص</h3>
 <p data-i18n="process.s2Desc">زيارة الموقع وفحص السطح أو الخزان أو مواضع التسرب بدقة.</p>
 </div>
-<div class="process-step reveal">
+<div class="process-step home-scroll">
 <span class="step-num">03</span>
 <h3 data-i18n="process.s3Title">تحديد الحل المناسب</h3>
 <p data-i18n="process.s3Desc">اقتراح نظام العزل أو الترميم الأنسب مع توضيح نطاق العمل.</p>
 </div>
-<div class="process-step reveal">
+<div class="process-step home-scroll">
 <span class="step-num">04</span>
 <h3 data-i18n="process.s4Title">التنفيذ</h3>
 <p data-i18n="process.s4Desc">بدء الأعمال وفق خطوات تحضير وتطبيق احترافية.</p>
 </div>
-<div class="process-step reveal">
+<div class="process-step home-scroll">
 <span class="step-num">05</span>
 <h3 data-i18n="process.s5Title">المراجعة والتسليم</h3>
 <p data-i18n="process.s5Desc">مراجعة جودة التنفيذ والتسليم حسب نطاق الخدمة المتفق عليه.</p>
@@ -552,8 +576,53 @@ bunyan_home: true
       var switchBtn = document.getElementById("langSwitch");
       if (switchBtn) {
         switchBtn.querySelector(".lang-active").textContent = lang === "ar" ? "EN" : "AR";
+        switchBtn.setAttribute("aria-label", lang === "ar" ? "التبديل إلى الإنجليزية" : "Switch to Arabic");
       }
-      localStorage.setItem(STORAGE_KEY, lang);
+      try { localStorage.setItem(STORAGE_KEY, lang); } catch (error) { /* Storage is optional. */ }
+    }
+
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var switchingLanguage = false;
+    async function switchLanguage(button) {
+      if (switchingLanguage) return;
+      var current = document.documentElement.lang;
+      var next = current === "ar" ? "en" : "ar";
+      if (reduceMotion.matches || typeof Element.prototype.animate !== "function") {
+        applyLanguage(next);
+        return;
+      }
+      switchingLanguage = true;
+      button.setAttribute("aria-disabled", "true");
+      var pieces = Array.from(document.querySelectorAll(".header-inner, #main-content, .site-footer, .fixed-contact"));
+      var side = next === "en" ? -1 : 1;
+      var outgoing = [], incoming = [];
+      var finishEarly = function () {
+        if (reduceMotion.matches) outgoing.concat(incoming).forEach(function (a) { a.cancel(); });
+      };
+      reduceMotion.addEventListener && reduceMotion.addEventListener("change", finishEarly);
+      try {
+        outgoing = pieces.map(function (element) {
+          return element.animate([{ opacity:1, translate:"0 0" }, { opacity:.04, translate:(side * 16) + "px 0" }],
+            { duration:650, easing:"cubic-bezier(.4,0,.65,1)", fill:"both" });
+        });
+        await Promise.allSettled(outgoing.map(function (a) { return a.finished; }));
+        applyLanguage(next);
+        outgoing.forEach(function (a) { a.cancel(); });
+        if (!reduceMotion.matches) {
+          incoming = pieces.map(function (element) {
+            return element.animate([{ opacity:.04, translate:(-side * 16) + "px 0" }, { opacity:1, translate:"0 0" }],
+              { duration:1250, easing:"cubic-bezier(.22,1,.36,1)", fill:"both" });
+          });
+          await Promise.allSettled(incoming.map(function (a) { return a.finished; }));
+        }
+      } catch (error) {
+        applyLanguage(next);
+      } finally {
+        outgoing.concat(incoming).forEach(function (a) { a.cancel(); });
+        reduceMotion.removeEventListener && reduceMotion.removeEventListener("change", finishEarly);
+        button.removeAttribute("aria-disabled");
+        switchingLanguage = false;
+      }
     }
 
     window.BunyanI18n = {
@@ -592,38 +661,33 @@ bunyan_home: true
        3) SCROLL REVEAL (prefers-reduced-motion aware)
        ========================================================= */
     function initAnimations() {
-      var prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      var revealEls = document.querySelectorAll(".reveal");
-
-      if (prefersReduced || !("IntersectionObserver" in window)) {
-        revealEls.forEach(function (el) { el.classList.add("visible"); });
-        return;
-      }
-
+      if (reduceMotion.matches || !("IntersectionObserver" in window)) return;
+      var blocks = document.querySelectorAll(".service-block .service-content, .service-block .service-media, .service-showcase-head, .service-showcase-body, .section-header, .home-scroll");
       var observer = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
-          }
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("home-side-visible");
+          observer.unobserve(entry.target);
         });
-      }, { threshold: 0.14, rootMargin: "0px 0px -40px 0px" });
-
-      revealEls.forEach(function (el) { observer.observe(el); });
+      }, { threshold:0.12, rootMargin:"0px 0px -18px 0px" });
+      blocks.forEach(function (element, i) {
+        element.classList.add(i % 2 === 0 ? "home-from-right" : "home-from-left");
+        observer.observe(element);
+      });
     }
 
     /* =========================================================
        5) BOOTSTRAP
        ========================================================= */
     document.addEventListener("DOMContentLoaded", function () {
-      var saved = localStorage.getItem(STORAGE_KEY);
+      var saved;
+      try { saved = localStorage.getItem(STORAGE_KEY); } catch (error) { /* Storage is optional. */ }
       applyLanguage(saved === "en" || saved === "ar" ? saved : "ar");
 
       var switchBtn = document.getElementById("langSwitch");
       if (switchBtn) {
         switchBtn.addEventListener("click", function () {
-          var current = document.documentElement.lang === "ar" ? "en" : "ar";
-          applyLanguage(current);
+          switchLanguage(switchBtn);
         });
       }
 
