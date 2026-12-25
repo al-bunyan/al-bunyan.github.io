@@ -1,0 +1,9 @@
+{%- assign gtm = site.bunyan_gtm_container | default: '' | strip -%}
+{%- assign prefix = gtm | slice: 0, 4 -%}
+{%- assign gtm_length = gtm | size -%}
+{%- if prefix == 'GTM-' and gtm_length > 8 and gtm_length < 18 -%}
+  {%- assign remaining = gtm | remove_first: 'GTM-' -%}
+  {%- assign allowed = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789' | split: '' -%}
+  {%- for symbol in allowed -%}{%- assign remaining = remaining | remove: symbol -%}{%- endfor -%}
+  {%- if remaining == '' -%}{{- gtm -}}{%- endif -%}
+{%- endif -%}

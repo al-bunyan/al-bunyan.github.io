@@ -6,42 +6,43 @@ bunyan_home: true
 
 <html class="lang-ar" dir="rtl" lang="ar">
 <head>
+{% include_relative _bunyan-seo-head.html %}
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title data-i18n="meta.title">عزل الأسطح والفوم والخزانات بالرياض | بنيان العزل</title>
 <meta name="description" data-i18n-content="meta.description" content="بنيان العزل بالرياض: عزل مائي وحراري للأسطح، رش الفوم، عزل الخزانات وكشف تسربات المياه. نعاين المشكلة أولاً ونحدد الحل المناسب.">
-<meta content="#073B25" name="theme-color"/>
-<link href="https://al-bunyan.github.io/" rel="canonical"/>
+<meta content="#153C32" name="theme-color"/>
+<link href="{{ site.bunyan_origin }}/" rel="canonical"/>
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://al-bunyan.github.io/">
+<meta property="og:url" content="{{ site.bunyan_origin }}/">
 <meta property="og:title" data-i18n-content="meta.title" content="عزل الأسطح والفوم والخزانات بالرياض | بنيان العزل">
 <meta property="og:description" data-i18n-content="meta.description" content="بنيان العزل بالرياض: عزل مائي وحراري للأسطح، رش الفوم، عزل الخزانات وكشف تسربات المياه. نعاين المشكلة أولاً ونحدد الحل المناسب.">
-<meta property="og:image" content="https://al-bunyan.github.io/building.jpg">
+<meta property="og:image" content="{{ site.bunyan_origin }}/building.jpg">
 <meta property="og:image:alt" content="واجهة مبنى">
 <meta property="og:locale" content="ar_SA">
 <meta property="og:site_name" content="بنيان العزل">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" data-i18n-content="meta.title" content="عزل الأسطح والفوم والخزانات بالرياض | بنيان العزل">
 <meta name="twitter:description" data-i18n-content="meta.description" content="بنيان العزل بالرياض: عزل مائي وحراري للأسطح، رش الفوم، عزل الخزانات وكشف تسربات المياه. نعاين المشكلة أولاً ونحدد الحل المناسب.">
-<meta name="twitter:image" content="https://al-bunyan.github.io/building.jpg">
+<meta name="twitter:image" content="{{ site.bunyan_origin }}/building.jpg">
 <meta name="twitter:image:alt" content="واجهة مبنى">
 <meta property="og:locale:alternate" content="en_US">
 <!-- Fonts -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
 <!-- Structured Data (Accurate, No Fabricated Credentials) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://al-bunyan.github.io/#bunyan",
+  "@type": "Organization",
+  "@id": "{{ site.bunyan_origin }}/#bunyan",
   "name": "بنيان العزل",
   "alternateName": "BUNYAN AL AZL",
-  "url": "https://al-bunyan.github.io/",
+  "url": "{{ site.bunyan_origin }}/",
   "description": "بنيان العزل بالرياض: عزل مائي وحراري للأسطح، رش الفوم، عزل الخزانات وكشف تسربات المياه. نعاين المشكلة أولاً ونحدد الحل المناسب.",
-  "logo": "https://al-bunyan.github.io/logo.png",
-  "image": "https://al-bunyan.github.io/building.jpg",
+  "logo": "{{ site.bunyan_origin }}/logo.png",
+  "image": "{{ site.bunyan_origin }}/building.jpg",
   "telephone": "+966544404693",
   "areaServed": {
     "@type": "City",
@@ -55,6 +56,7 @@ bunyan_home: true
 </script>
 <!-- ==================== STYLES ==================== -->
 <link href="/bunyan-site.css" rel="stylesheet"/>
+<link rel="stylesheet" href="/bunyan-design.css">
 <script src="/bunyan-inner.js" defer></script>
 <style>
 @keyframes home-enter-side {
@@ -88,8 +90,11 @@ bunyan_home: true
 }
 .home-page #langSwitch[aria-disabled="true"] { cursor:progress; }
 </style>
+<script src="/bunyan-experience.js" defer></script>
+<script src="/bunyan-tracking.js" defer></script>
 </head>
 <body class="home-page">
+{% include_relative _bunyan-gtm-body.html %}
 <a class="skip-link" data-i18n="a11y.skip" href="#main-content">تخطى إلى المحتوى الرئيسي</a>
 <!-- ==================== HEADER ==================== -->
 {% include_relative _bunyan-header.html %}
@@ -97,26 +102,27 @@ bunyan_home: true
 <!-- ==================== HERO ==================== -->
 <section class="hero" id="hero">
 <div class="hero-backdrop">
-<img alt="" class="hero-img" fetchpriority="high" src="building.jpg"/>
+<img width="1400" height="952" alt="" class="hero-img" fetchpriority="high" src="building.webp"/>
 <div class="hero-overlay"></div>
+<div class="hero-image-note"><span class="architectural-notch" aria-hidden="true"></span><span lang="en" dir="ltr">BUNYAN / 01</span><span data-i18n="hero.imageNote">صورة معمارية توضيحية</span></div>
 </div>
 <div class="container hero-content">
 <div class="hero-eyebrow home-hero-in home-from-left">
 <span class="eyebrow-line"></span>
 <span data-i18n="hero.eyebrow">هندسة العزل المائي والحراري للمباني</span>
 </div>
-<h1 class="hero-title home-hero-in home-from-right" data-i18n="hero.title">حماية تبدأ من الأساس… وراحة تدوم.</h1>
+<h1 class="hero-title home-hero-in home-from-right" data-i18n="hero.title">عزل يحمي المبنى. وكشف يبدأ من السبب.</h1>
 <p class="hero-subtitle home-hero-in home-from-left" data-i18n="hero.subtitle">
           حلول متكاملة لعزل الأسطح والخزانات، عزل الفوم، كشف التسربات والترميم، باهتمام يبدأ من التشخيص وينتهي بجودة التنفيذ.
         </p>
 <div class="hero-cta-group">
-<a class="btn btn-gold contact-btn home-hero-in home-cta-call home-from-right" href="tel:+966544404693">
+<a class="btn btn-outline-light contact-btn home-hero-in home-cta-call home-from-right" href="tel:+966544404693">
 <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 18 18 0 0 1-7.8-2.8 18 18 0 0 1-5.5-5.5 18 18 0 0 1-2.8-7.9A2 2 0 0 1 5.7 3h3a2 2 0 0 1 2 1.7l.6 3a2 2 0 0 1-.5 2.1l-1.3 1.3a14 14 0 0 0 5.5 5.5l1.3-1.3a2 2 0 0 1 2.1-.5l3 .6a2 2 0 0 1 .6 1.5Z"/></svg>
 <span data-i18n="hero.ctaCall">اتصل بنا</span>
 </a>
-<a class="btn btn-outline-light contact-btn home-hero-in home-cta-wa home-from-left" href="https://wa.me/966544404693">
+<a class="btn btn-gold contact-btn home-hero-in home-cta-wa home-from-left" data-bunyan-intent="request_inspection" href="https://wa.me/966544404693">
 <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.9 8.9 0 0 1-9 9 9 9 0 0 1-4.1-1L3 21l1.5-4.6A9 9 0 1 1 21 11.5Z"/><path d="M9 8.5c-.8 1 .4 3 1.9 4.5s3.5 2.6 4.5 1.9l.7-.7-2.1-1.3-.8.6a6.3 6.3 0 0 1-2.7-2.7l.6-.8L9.8 8l-.8.5Z"/></svg>
-<span data-i18n="hero.ctaWhatsApp">واتساب</span>
+<span data-i18n="hero.ctaInspection">اطلب معاينة</span>
 </a>
 <a class="hero-service-link home-hero-in home-from-right" data-i18n="hero.ctaSecondary" href="#services">اكتشف خدماتنا</a>
 </div>
@@ -146,7 +152,7 @@ bunyan_home: true
 <!-- SERVICE 01: ROOF -->
 <article class="service-block service-layout-right" data-service-key="roof" id="service-roof">
 <div class="service-media">
-<img alt="عزل الأسطح والعزل المائي للأسطح الخرسانية" loading="lazy" src="bunyan-service-roof.jpg"/>
+<img decoding="async" width="777" height="511" alt="عزل الأسطح والعزل المائي للأسطح الخرسانية" loading="lazy" src="bunyan-service-roof.webp"/>
 <span class="service-number">01</span>
 </div>
 <div class="service-content">
@@ -177,7 +183,7 @@ bunyan_home: true
 <!-- SERVICE 02: TANK -->
 <article class="service-block service-layout-left dark-panel" data-service-key="tank" id="service-tank">
 <div class="service-media">
-<img alt="عامل يطلي السطح الداخلي لخزان المياه" loading="lazy" src="bunyan-service-tank.jpg"/>
+<img decoding="async" width="588" height="321" alt="عامل يطلي السطح الداخلي لخزان المياه" loading="lazy" src="bunyan-service-tank.webp"/>
 <span class="service-number">02</span>
 </div>
 <div class="service-content">
@@ -218,7 +224,7 @@ bunyan_home: true
 </div>
 <div class="service-showcase-body">
 <div class="service-media-wide">
-<img alt="رش عزل الفوم البولي يوريثان على الأسطح" loading="lazy" src="bunyan-service-foam.jpg"/>
+<img decoding="async" width="1280" height="698" alt="رش عزل الفوم البولي يوريثان على الأسطح" loading="lazy" src="bunyan-service-foam.webp"/>
 </div>
 <div class="service-showcase-panel">
 <div class="detail-box">
@@ -242,7 +248,7 @@ bunyan_home: true
 <!-- SERVICE 04: LEAK -->
 <article class="service-block service-layout-right editorial-alt" data-service-key="leak" id="service-leak">
 <div class="service-media">
-<img alt="فحص وكشف تسربات المياه في المباني" loading="lazy" src="bunyan-service-leak.jpg"/>
+<img decoding="async" width="1280" height="704" alt="فحص وكشف تسربات المياه في المباني" loading="lazy" src="bunyan-service-leak.webp"/>
 <span class="service-number">04</span>
 </div>
 <div class="service-content">
@@ -272,7 +278,7 @@ bunyan_home: true
 <!-- SERVICE 05: RESTORATION -->
 <article class="service-block service-layout-left" data-service-key="restoration" id="service-restoration">
 <div class="service-media">
-<img alt="عامل يصلح جداراً داخلياً من الطوب" loading="lazy" src="bunyan-service-restoration.jpg"/>
+<img decoding="async" width="614" height="442" alt="عامل يصلح جداراً داخلياً من الطوب" loading="lazy" src="bunyan-service-restoration.webp"/>
 <span class="service-number">05</span>
 </div>
 <div class="service-content">
@@ -392,28 +398,28 @@ bunyan_home: true
 </div>
 <div class="editorial-gallery">
 <figure class="gallery-item gallery-tall">
-<img alt="مرجع توضيحي: أعمال عزل الأسطح" loading="lazy" src="bunyan-project-01.jpg"/>
+<img decoding="async" width="800" height="450" alt="مرجع توضيحي: أعمال عزل الأسطح" loading="lazy" src="bunyan-project-01.webp"/>
 <figcaption>
 <span data-i18n="projects.cat1">عزل مائي وحراري</span>
 <strong data-i18n="projects.item1">أنظمة عزل الأسطح</strong>
 </figcaption>
 </figure>
 <figure class="gallery-item gallery-wide">
-<img alt="مرجع توضيحي: عزل الفوم للأسطح والمباني" loading="lazy" src="bunyan-project-02.jpg"/>
+<img decoding="async" width="1280" height="719" alt="مرجع توضيحي: عزل الفوم للأسطح والمباني" loading="lazy" src="bunyan-project-02.webp"/>
 <figcaption>
 <span data-i18n="projects.cat2">بولي يوريثان</span>
 <strong data-i18n="projects.item2">تطبيقات عزل الفوم</strong>
 </figcaption>
 </figure>
 <figure class="gallery-item">
-<img alt="خزان مياه من الداخل بعد تطبيق الطلاء العازل" loading="lazy" src="bunyan-project-03.jpg"/>
+<img decoding="async" width="588" height="441" alt="خزان مياه من الداخل بعد تطبيق الطلاء العازل" loading="lazy" src="bunyan-project-03.webp"/>
 <figcaption>
 <span data-i18n="projects.cat3">خزانات المياه</span>
 <strong data-i18n="projects.item3">حماية الخزانات الداخلية والخارجية</strong>
 </figcaption>
 </figure>
 <figure class="gallery-item">
-<img alt="عامل ينفذ أعمال التشطيب الداخلي" loading="lazy" src="bunyan-project-04.jpg"/>
+<img decoding="async" width="654" height="458" alt="عامل ينفذ أعمال التشطيب الداخلي" loading="lazy" src="bunyan-project-04.webp"/>
 <figcaption>
 <span data-i18n="projects.cat4">ترميم ومعالجة</span>
 <strong data-i18n="projects.item4">إصلاح التشققات والتشطيب</strong>
@@ -497,7 +503,7 @@ bunyan_home: true
 </div>
 </div>
 </section>
-<!-- ==================== CONTACT ==================== -->
+<section class="home-action home-scroll" aria-labelledby="home-action-title"><div class="container home-action-grid"><div><span class="section-index" data-i18n="hero.nextLabel">الخطوة التالية</span><h2 id="home-action-title" data-i18n="hero.nextTitle">عندك أثر رطوبة أو تحتاج تعزل سطحك؟</h2><p data-i18n="hero.nextCopy">ابدأ بوصف الحالة والحي. نوضح لك وش تحتاج قبل اختيار طريقة المعالجة.</p></div><a class="btn btn-gold" href="https://wa.me/966544404693" data-bunyan-intent="click_quote_button" data-i18n="hero.quote">استفسر عن عرض سعر</a></div></section>
 
 </main>
 <!-- ==================== FOOTER ==================== -->
@@ -516,7 +522,7 @@ bunyan_home: true
         a11y:{skip:"تخطى إلى المحتوى الرئيسي"},
         brand:{nameAr:"بنيان العزل",nameEn:"BUNYAN AL AZL"},
         nav:{services:"الخدمات",why:"لماذا بنيان",process:"رحلة العمل",projects:"معرض الصور",faq:"الأسئلة الشائعة",leak:"كشف التسربات",tank:"عزل الخزانات",articles:"المقالات",callNow:"اتصل الآن",home:"الرئيسية",allServices:"كل الخدمات",aboutMenu:"عن بنيان",roof:"عزل الأسطح",foam:"عزل الفوم",restoration:"الترميم"},
-        hero:{eyebrow:"هندسة العزل المائي والحراري للمباني",title:"حماية تبدأ من الأساس… وراحة تدوم.",subtitle:"حلول متكاملة لعزل الأسطح والخزانات، عزل الفوم، كشف التسربات والترميم، باهتمام يبدأ من التشخيص وينتهي بجودة التنفيذ.",ctaCall:"اتصل بنا",ctaWhatsApp:"واتساب",ctaSecondary:"اكتشف خدماتنا",meta1Label:"منهجية العمل",meta1Value:"تشخيص دقيق قبل التنفيذ",meta2Label:"مجالات التخصص",meta2Value:"أسطح • خزانات • فوم • تسربات • ترميم"},
+        hero:{nextLabel:"الخطوة التالية",nextTitle:"عندك أثر رطوبة أو تحتاج تعزل سطحك؟",nextCopy:"ابدأ بوصف الحالة والحي. نوضح لك وش تحتاج قبل اختيار طريقة المعالجة.",quote:"استفسر عن عرض سعر",ctaInspection:"اطلب معاينة",imageNote:"صورة معمارية توضيحية",eyebrow:"هندسة العزل المائي والحراري للمباني",title:"عزل يحمي المبنى. وكشف يبدأ من السبب.",subtitle:"حلول متكاملة لعزل الأسطح والخزانات، عزل الفوم، كشف التسربات والترميم، باهتمام يبدأ من التشخيص وينتهي بجودة التنفيذ.",ctaCall:"اتصل بنا",ctaWhatsApp:"واتساب",ctaSecondary:"اكتشف خدماتنا",meta1Label:"منهجية العمل",meta1Value:"تشخيص دقيق قبل التنفيذ",meta2Label:"مجالات التخصص",meta2Value:"أسطح • خزانات • فوم • تسربات • ترميم"},
         services:{tag:"الخدمات",heading:"أنظمة عزل متخصصة لكل تفصيلة في المبنى",lead:"نتعامل مع كل خدمة كمنظومة هندسية متكاملة تبدأ بفحص السطح أو الخزان أو موضع التسرب، ثم اختيار النظام المناسب وضمان جودة التحضير والتنفيذ."},
         service:{
           roof:{kicker:"العزل المائي والحراري",title:"عزل الأسطح",desc:"حماية شاملة لأسطح المباني من تسربات مياه الأمطار والعوامل الجوية وأشعة الشمس المباشرة، مع اختيار نظام العزل المناسب لطبيعة السطح.",problemTitle:"المشكلة التي نعالجها",problem:"تسرب المياه عبر الشقوق والفواصل، ارتفاع حرارة الأدوار العليا، وتلف طبقات اللياسة والعزل القديمة.",solutionTitle:"الحل الهندسي",solution:"تهيئة السطح ومعالجة الميول والشقوق، ثم تطبيق نظام العزل المائي والحراري المناسب مع طبقة حماية نهائية.",p1:"الحماية المائية من الرطوبة والأمطار",p2:"تقليل انتقال الحرارة إلى الأدوار السفلية",p3:"تحضير وتنظيف ومعالجة السطح قبل التطبيق",p4:"اختيار نظام العزل الملائم لنوع السطح"},
@@ -536,7 +542,7 @@ bunyan_home: true
         a11y:{skip:"Skip to main content"},
         brand:{nameAr:"BUNYAN AL AZL",nameEn:"BUNYAN AL AZL"},
         nav:{services:"Services",why:"Why Bunyan",process:"Our Process",projects:"Gallery",faq:"FAQ",leak:"Leak detection",tank:"Tank insulation",articles:"Articles",callNow:"Call now",home:"Home",allServices:"All services",aboutMenu:"About Bunyan",roof:"Roof insulation",foam:"Foam insulation",restoration:"Restoration"},
-        hero:{eyebrow:"Waterproofing & Thermal Building Engineering",title:"Protection That Starts at the Foundation. Peace of Mind That Lasts.",subtitle:"Integrated solutions for roof and tank insulation, foam insulation, leak detection, and restoration—with care that starts from diagnosis and ends in quality execution.",ctaCall:"Call us",ctaWhatsApp:"WhatsApp",ctaSecondary:"Explore Services",meta1Label:"Methodology",meta1Value:"Accurate diagnosis before execution",meta2Label:"Specializations",meta2Value:"Roofs • Tanks • Foam • Leaks • Restoration"},
+        hero:{nextLabel:"Next step",nextTitle:"Seeing damp patches or planning to insulate a roof?",nextCopy:"Share the symptoms and area. We’ll explain what needs checking before you choose a treatment.",quote:"Ask for a quote",ctaInspection:"Request inspection",imageNote:"Illustrative architecture",eyebrow:"Waterproofing & Thermal Building Engineering",title:"Protect the building. Find the cause first.",subtitle:"Integrated solutions for roof and tank insulation, foam insulation, leak detection, and restoration—with care that starts from diagnosis and ends in quality execution.",ctaCall:"Call us",ctaWhatsApp:"WhatsApp",ctaSecondary:"Explore Services",meta1Label:"Methodology",meta1Value:"Accurate diagnosis before execution",meta2Label:"Specializations",meta2Value:"Roofs • Tanks • Foam • Leaks • Restoration"},
         services:{tag:"Services",heading:"Specialized Insulation Systems for Every Building Detail",lead:"We treat each service as an integrated engineering system starting with inspecting the roof, tank, or leak source, selecting the right system, and ensuring preparation and execution quality."},
         service:{
           roof:{kicker:"Waterproofing & Thermal Protection",title:"Roof Insulation",desc:"Comprehensive protection for building rooftops against rainwater infiltration, weather exposure, and direct sunlight, selecting the appropriate system for each roof.",problemTitle:"The Problem We Solve",problem:"Water seepage through cracks and joints, elevated heat transfer to upper floors, and deterioration of old plaster and insulation layers.",solutionTitle:"Our Engineering Solution",solution:"Surface preparation, slope and crack treatment, followed by applying the suitable waterproofing and thermal insulation system with a protective finishing layer.",p1:"Water protection against moisture and rain",p2:"Reducing heat transfer to lower floors",p3:"Cleaning and preparing the surface prior to application",p4:"Selecting the right system for the roof type"},

@@ -1,0 +1,14 @@
+{%- if site.bunyan_search_console_token != nil and site.bunyan_search_console_token != '' and page.url == '/' -%}
+<meta name="google-site-verification" content="{{ site.bunyan_search_console_token | escape }}">
+{%- endif -%}
+{%- capture bunyan_gtm_id -%}{%- include_relative _bunyan-gtm-id.html -%}{%- endcapture -%}
+{%- assign bunyan_gtm_id = bunyan_gtm_id | strip -%}
+{%- if bunyan_gtm_id != '' and page.url != '/admin.html' -%}
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','{{ bunyan_gtm_id }}');</script>
+<!-- End Google Tag Manager -->
+{%- endif -%}

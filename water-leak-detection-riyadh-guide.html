@@ -1,6 +1,9 @@
 ---
 layout: null
 bunyan_article: true
+article_topic: leak
+article_cover: /bunyan-service-leak.webp
+article_minutes: 17
 publication_date: "2026-12-24"
 article_title: "كشف تسربات المياه بالرياض: من فحص العداد إلى تحديد المصدر"
 article_description: "كيف تعرف مصدر تسرب المياه؟ تعلّم فحص العداد عند ارتفاع الفاتورة، والفرق بين تسرب المواسير والصرف والعزل، ومتى يفيد الكشف بدون تكسير في الرياض."
@@ -9,31 +12,33 @@ article_category: "كشف التسربات"
 <!doctype html>
 <html class="lang-ar" lang="ar" dir="rtl">
 <head>
+{% include_relative _bunyan-seo-head.html %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#073b25">
+<meta name="theme-color" content="#153C32">
 <title>كشف تسربات المياه بالرياض: من فحص العداد إلى تحديد المصدر | بنيان العزل</title>
-<link rel="canonical" href="https://al-bunyan.github.io/water-leak-detection-riyadh-guide.html">
+<link rel="canonical" href="{{ site.bunyan_origin }}/water-leak-detection-riyadh-guide.html">
 <meta name="description" content="كيف تعرف مصدر تسرب المياه؟ تعلّم فحص العداد عند ارتفاع الفاتورة، والفرق بين تسرب المواسير والصرف والعزل، ومتى يفيد الكشف بدون تكسير في الرياض.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="كشف تسربات المياه بالرياض: من فحص العداد إلى تحديد المصدر | بنيان العزل">
 <meta name="twitter:description" content="كيف تعرف مصدر تسرب المياه؟ تعلّم فحص العداد عند ارتفاع الفاتورة، والفرق بين تسرب المواسير والصرف والعزل، ومتى يفيد الكشف بدون تكسير في الرياض.">
-<meta name="twitter:image" content="https://al-bunyan.github.io/bunyan-service-leak.jpg">
+<meta name="twitter:image" content="{{ site.bunyan_origin }}/bunyan-service-leak.jpg">
 <meta name="twitter:image:alt" content="صورة توضيحية لفحص تسربات المياه">
 <meta property="og:type" content="article">
 <meta property="og:title" content="كشف تسربات المياه بالرياض: من فحص العداد إلى تحديد المصدر | بنيان العزل">
 <meta property="og:description" content="كيف تعرف مصدر تسرب المياه؟ تعلّم فحص العداد عند ارتفاع الفاتورة، والفرق بين تسرب المواسير والصرف والعزل، ومتى يفيد الكشف بدون تكسير في الرياض.">
-<meta property="og:url" content="https://al-bunyan.github.io/water-leak-detection-riyadh-guide.html">
+<meta property="og:url" content="{{ site.bunyan_origin }}/water-leak-detection-riyadh-guide.html">
 <meta property="og:site_name" content="بنيان العزل">
 <meta property="og:locale" content="ar_SA">
-<meta property="og:image" content="https://al-bunyan.github.io/bunyan-service-leak.jpg">
+<meta property="og:image" content="{{ site.bunyan_origin }}/bunyan-service-leak.jpg">
 <meta property="og:image:alt" content="صورة توضيحية لفحص تسربات المياه">
 <meta property="article:section" content="كشف التسربات">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "@id": "https://al-bunyan.github.io/water-leak-detection-riyadh-guide.html#article", "mainEntityOfPage": "https://al-bunyan.github.io/water-leak-detection-riyadh-guide.html", "headline": "كشف تسربات المياه بالرياض: من فحص العداد إلى تحديد المصدر", "description": "كيف تعرف مصدر تسرب المياه؟ تعلّم فحص العداد عند ارتفاع الفاتورة، والفرق بين تسرب المواسير والصرف والعزل، ومتى يفيد الكشف بدون تكسير في الرياض.", "inLanguage": "ar-SA", "datePublished": "2026-12-24", "image": ["https://al-bunyan.github.io/bunyan-service-leak.jpg"], "articleSection": "كشف التسربات", "author": {"@type": "Organization", "@id": "https://al-bunyan.github.io/#bunyan", "name": "بنيان العزل", "url": "https://al-bunyan.github.io/", "logo": "https://al-bunyan.github.io/logo.png"}, "publisher": {"@id": "https://al-bunyan.github.io/#bunyan"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://al-bunyan.github.io/"}, {"@type": "ListItem", "position": 2, "name": "المقالات", "item": "https://al-bunyan.github.io/articles.html"}, {"@type": "ListItem", "position": 3, "name": "كشف تسربات المياه بالرياض: من فحص العداد إلى تحديد المصدر", "item": "https://al-bunyan.github.io/water-leak-detection-riyadh-guide.html"}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "@id": "{{ site.bunyan_origin }}/water-leak-detection-riyadh-guide.html#article", "mainEntityOfPage": "{{ site.bunyan_origin }}/water-leak-detection-riyadh-guide.html", "headline": "كشف تسربات المياه بالرياض: من فحص العداد إلى تحديد المصدر", "description": "كيف تعرف مصدر تسرب المياه؟ تعلّم فحص العداد عند ارتفاع الفاتورة، والفرق بين تسرب المواسير والصرف والعزل، ومتى يفيد الكشف بدون تكسير في الرياض.", "inLanguage": "ar-SA", "datePublished": "2026-12-24", "image": ["{{ site.bunyan_origin }}/bunyan-service-leak.jpg"], "articleSection": "كشف التسربات", "author": {"@type": "Organization", "@id": "{{ site.bunyan_origin }}/#bunyan", "name": "بنيان العزل", "url": "{{ site.bunyan_origin }}/", "logo": "{{ site.bunyan_origin }}/logo.png"}, "publisher": {"@id": "{{ site.bunyan_origin }}/#bunyan"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "{{ site.bunyan_origin }}/"}, {"@type": "ListItem", "position": 2, "name": "المقالات", "item": "{{ site.bunyan_origin }}/articles.html"}, {"@type": "ListItem", "position": 3, "name": "كشف تسربات المياه بالرياض: من فحص العداد إلى تحديد المصدر", "item": "{{ site.bunyan_origin }}/water-leak-detection-riyadh-guide.html"}]}]</script>
 <link href="https://fonts.googleapis.com" rel="preconnect">
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/bunyan-site.css">
+<link rel="stylesheet" href="/bunyan-design.css">
 <script src="/bunyan-inner.js" defer></script>
 <style>
 .guide-map{margin:0 0 1.95rem;padding:1rem 1.25rem;background:#f5f1e6;border:1px solid #ded6c5;border-inline-start:4px solid #ad8744;border-radius:9px}.article-prose .guide-map h2{margin:0 0 .45rem;font-size:1.08rem}.guide-map ol{margin-inline-start:1.2rem}.guide-map a{display:inline-block;min-height:32px}.article-prose a{color:#0b5432;text-decoration:underline;text-underline-offset:.2em}.article-prose a:hover{color:#073b25}.article-prose > h2[id]{border-top:1px solid #e4e8df;padding-top:1rem;margin-top:1.95rem;font-size:clamp(1.18rem,2.4vw,1.5rem);line-height:1.48;color:#073b25}.article-prose h3{font-size:clamp(1.04rem,1.7vw,1.17rem);line-height:1.55;color:#173d2b}.article-prose p{line-height:1.92}.article-prose ol,.article-prose ul{padding-inline-start:.35rem}.article-prose ul{list-style:disc;margin-inline-start:1.3rem}
@@ -43,16 +48,19 @@ article_category: "كشف التسربات"
 <style>
 .guide-video{width:min(100%,21rem);margin:1.6rem auto 2rem}.article-prose .guide-video h2{margin:0 0 .7rem;color:#073b25;font-size:1.16rem;line-height:1.55}.guide-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;border-radius:10px;background:#111}.guide-video figcaption{margin-top:.55rem;font-size:.88rem}.guide-video figcaption a{display:inline-flex;align-items:center;min-height:44px}@media print{.guide-video video{display:none}}
 </style>
+<script src="/bunyan-experience.js" defer></script>
+<script src="/bunyan-tracking.js" defer></script>
 </head>
 <body>
+{% include_relative _bunyan-gtm-body.html %}
 <a class="skip-link" href="#main-content">تخطى إلى المحتوى الرئيسي</a>
 {% include_relative _bunyan-header.html %}
 <main id="main-content" class="motion-main">
 <article>
 <header class="inner-hero page-hero"><div class="container page-hero-copy"><div class="crumb"><a href="/">الرئيسية</a><span aria-hidden="true">‹</span><a href="/articles.html">المقالات</a></div>
-<div class="article-kicker"><span>كشف التسربات</span><time datetime="2026-12-24">2026-12-24</time><span>بنيان العزل</span></div>
+<div class="article-kicker"><span>كشف التسربات</span><time datetime="2026-12-24">2026-12-24</time><span class="reading-time">قراءة 17 دقيقة تقريباً</span><span>بنيان العزل</span></div>
 <h1>كشف تسربات المياه بالرياض: من فحص العداد إلى تحديد المصدر</h1><p class="inner-lead">كيف تعرف مصدر تسرب المياه؟ تعلّم فحص العداد عند ارتفاع الفاتورة، والفرق بين تسرب المواسير والصرف والعزل، ومتى يفيد الكشف بدون تكسير في الرياض.</p></div></header>
-<div class="inner-content inner-shell"><div class="container article-list"><div class="article-prose">
+<div class="inner-content inner-shell"><div class="container article-list"><div class="article-prose editorial-prose">
 <nav class="guide-map" aria-labelledby="guide-map-heading"><h2 id="guide-map-heading">محتويات الدليل</h2><ol><li><a href="#section-1">إذا ارتفعت فاتورة المياه أو ظهرت بقعة رطوبة، من أين تبدأ؟</a></li><li><a href="#section-2">كيف تفرّق بين تسرب التغذية ومشكلة الصرف والعزل؟</a></li><li><a href="#section-3">فحص عداد المياه في البيت من دون تكسير</a></li><li><a href="#section-4">أين تبحث عن القرائن في المنزل؟</a></li><li><a href="#section-5">كيف يعمل كشف التسربات بدون تكسير؟ وما حدوده؟</a></li><li><a href="#section-6">ارتفاع فاتورة المياه في الرياض: كيف ترتب الأدلة؟</a></li><li><a href="#section-7">ما الذي تطلبه عند معاينة تسرب المياه؟</a></li><li><a href="#section-8">ثلاث حالات توضح كيف يتغير مسار الفحص</a></li><li><a href="#section-9">أسئلة شائعة عن كشف تسربات المياه</a></li><li><a href="#section-10">الخلاصة: ابدأ بإثبات المسار قبل إصلاح الأثر</a></li></ol></nav>
 <h2 id="section-1">إذا ارتفعت فاتورة المياه أو ظهرت بقعة رطوبة، من أين تبدأ؟</h2>
 <p>ارتفاع فاتورة المياه لا يخبرك أين تذهب المياه، وبقعة الرطوبة لا تكشف بالضرورة المكان الذي خرجت منه. قد تجد أن السبب عوامة لا تغلق في الخزان، أو صندوق طرد يمرر الماء بصمت، أو وصلة مدفونة بين العداد والخزان. وقد يكون الاستهلاك طبيعياً بينما الرطوبة ناتجة عن خلل في الصرف أو دخول مياه المطر من السطح. لذلك يبدأ كشف تسربات المياه في الرياض بتحديد متى تظهر المشكلة وما الذي يتغير معها، قبل طلب إصلاح أو إزالة بلاط.</p>

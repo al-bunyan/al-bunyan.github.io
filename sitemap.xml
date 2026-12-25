@@ -3,20 +3,20 @@ layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://al-bunyan.github.io/</loc></url>
-  <url><loc>https://al-bunyan.github.io/leak-detection.html</loc></url>
-  <url><loc>https://al-bunyan.github.io/tank-insulation.html</loc></url>
-  <url><loc>https://al-bunyan.github.io/articles.html</loc></url>
-  <url><loc>https://al-bunyan.github.io/services.html</loc></url>
-  <url><loc>https://al-bunyan.github.io/roof-insulation.html</loc></url>
-  <url><loc>https://al-bunyan.github.io/foam-insulation.html</loc></url>
-  <url><loc>https://al-bunyan.github.io/restoration.html</loc></url>
-  <url><loc>https://al-bunyan.github.io/about.html</loc></url>
-  <url><loc>https://al-bunyan.github.io/process.html</loc></url>
-  <url><loc>https://al-bunyan.github.io/gallery.html</loc></url>
-  <url><loc>https://al-bunyan.github.io/faq.html</loc></url>
+  <url><loc>{{ site.bunyan_origin }}/</loc></url>
+  <url><loc>{{ site.bunyan_origin }}/leak-detection.html</loc></url>
+  <url><loc>{{ site.bunyan_origin }}/tank-insulation.html</loc></url>
+  <url><loc>{{ site.bunyan_origin }}/articles.html</loc></url>
+  <url><loc>{{ site.bunyan_origin }}/services.html</loc></url>
+  <url><loc>{{ site.bunyan_origin }}/roof-insulation.html</loc></url>
+  <url><loc>{{ site.bunyan_origin }}/foam-insulation.html</loc></url>
+  <url><loc>{{ site.bunyan_origin }}/restoration.html</loc></url>
+  <url><loc>{{ site.bunyan_origin }}/about.html</loc></url>
+  <url><loc>{{ site.bunyan_origin }}/process.html</loc></url>
+  <url><loc>{{ site.bunyan_origin }}/gallery.html</loc></url>
+  <url><loc>{{ site.bunyan_origin }}/faq.html</loc></url>
 {% assign published_pages = site.pages | where: 'bunyan_article', true %}
 {% for entry in published_pages %}
-  <url><loc>https://al-bunyan.github.io{{ entry.url | escape }}</loc></url>
+  <url><loc>{{ site.bunyan_origin }}{{ entry.url | escape }}</loc></url>
 {% endfor %}
 </urlset>

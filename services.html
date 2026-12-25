@@ -4,24 +4,25 @@ layout: null
 <!doctype html>
 <html class="lang-ar" dir="rtl" lang="ar">
 <head>
+{% include_relative _bunyan-seo-head.html %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#073b25">
+<meta name="theme-color" content="#153C32">
 <title>خدمات العزل وكشف التسربات والترميم بالرياض | بنيان العزل</title>
 <meta name="description" content="اختر الخدمة حسب المشكلة: حرارة السطح، نقص مياه الخزان، رطوبة لا تعرف مصدرها أو تلف يحتاج إلى ترميم.">
-<link rel="canonical" href="https://al-bunyan.github.io/services.html">
+<link rel="canonical" href="{{ site.bunyan_origin }}/services.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="خدمات العزل وكشف التسربات والترميم بالرياض | بنيان العزل">
 <meta property="og:description" content="اختر الخدمة حسب المشكلة: حرارة السطح، نقص مياه الخزان، رطوبة لا تعرف مصدرها أو تلف يحتاج إلى ترميم.">
-<meta property="og:url" content="https://al-bunyan.github.io/services.html">
-<meta property="og:image" content="https://al-bunyan.github.io/building.jpg">
+<meta property="og:url" content="{{ site.bunyan_origin }}/services.html">
+<meta property="og:image" content="{{ site.bunyan_origin }}/building.jpg">
 <meta property="og:locale" content="ar_SA">
 <meta property="og:site_name" content="بنيان العزل">
 <meta property="og:image:alt" content="صورة توضيحية: خدمات بنيان العزل">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="خدمات العزل وكشف التسربات والترميم بالرياض | بنيان العزل">
 <meta name="twitter:description" content="اختر الخدمة حسب المشكلة: حرارة السطح، نقص مياه الخزان، رطوبة لا تعرف مصدرها أو تلف يحتاج إلى ترميم.">
-<meta name="twitter:image" content="https://al-bunyan.github.io/building.jpg">
+<meta name="twitter:image" content="{{ site.bunyan_origin }}/building.jpg">
 <meta name="twitter:image:alt" content="صورة توضيحية: خدمات بنيان العزل">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -30,11 +31,11 @@ layout: null
       "@type": "CollectionPage",
       "name": "خدمات بنيان العزل",
       "description": "اختر الخدمة حسب المشكلة: حرارة السطح، نقص مياه الخزان، رطوبة لا تعرف مصدرها أو تلف يحتاج إلى ترميم.",
-      "url": "https://al-bunyan.github.io/services.html",
+      "url": "{{ site.bunyan_origin }}/services.html",
       "inLanguage": "ar-SA",
-      "image": "https://al-bunyan.github.io/building.jpg",
+      "image": "{{ site.bunyan_origin }}/building.jpg",
       "publisher": {
-        "@id": "https://al-bunyan.github.io/#bunyan"
+        "@id": "{{ site.bunyan_origin }}/#bunyan"
       },
       "mainEntity": {
         "@type": "ItemList",
@@ -43,31 +44,31 @@ layout: null
             "@type": "ListItem",
             "position": 1,
             "name": "عزل الأسطح",
-            "url": "https://al-bunyan.github.io/roof-insulation.html"
+            "url": "{{ site.bunyan_origin }}/roof-insulation.html"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "عزل الفوم",
-            "url": "https://al-bunyan.github.io/foam-insulation.html"
+            "url": "{{ site.bunyan_origin }}/foam-insulation.html"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "كشف تسربات المياه",
-            "url": "https://al-bunyan.github.io/leak-detection.html"
+            "url": "{{ site.bunyan_origin }}/leak-detection.html"
           },
           {
             "@type": "ListItem",
             "position": 4,
             "name": "عزل خزانات المياه",
-            "url": "https://al-bunyan.github.io/tank-insulation.html"
+            "url": "{{ site.bunyan_origin }}/tank-insulation.html"
           },
           {
             "@type": "ListItem",
             "position": 5,
             "name": "ترميم المباني",
-            "url": "https://al-bunyan.github.io/restoration.html"
+            "url": "{{ site.bunyan_origin }}/restoration.html"
           }
         ]
       }
@@ -79,13 +80,13 @@ layout: null
           "@type": "ListItem",
           "position": 1,
           "name": "الرئيسية",
-          "item": "https://al-bunyan.github.io/"
+          "item": "{{ site.bunyan_origin }}/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "خدمات بنيان العزل",
-          "item": "https://al-bunyan.github.io/services.html"
+          "item": "{{ site.bunyan_origin }}/services.html"
         }
       ]
     }
@@ -93,16 +94,20 @@ layout: null
 }</script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/bunyan-site.css">
+<link rel="stylesheet" href="/bunyan-design.css">
 <script src="/bunyan-inner.js" defer></script>
+<script src="/bunyan-experience.js" defer></script>
+<script src="/bunyan-tracking.js" defer></script>
 </head>
 <body>
+{% include_relative _bunyan-gtm-body.html %}
 <a class="skip-link" href="#main-content">تخطى إلى المحتوى الرئيسي</a>
 {% include_relative _bunyan-header.html %}
 <main id="main-content" class="motion-main">
 <section class="inner-hero page-hero"><div class="container page-hero-grid"><div class="page-hero-copy"><div class="crumb"><a href="/">الرئيسية</a><span aria-hidden="true">‹</span><span aria-current="page">خدمات بنيان العزل</span></div><h1>خدمات بنيان العزل</h1><p class="inner-lead">اختر الخدمة حسب المشكلة: حرارة السطح، نقص مياه الخزان، رطوبة لا تعرف مصدرها أو تلف يحتاج إلى ترميم.</p></div></div></section>
-<div class="inner-content inner-shell"><div class="container page-stack"><section class="page-block"><h2>اختر الخدمة</h2><div class="service-cards service-listing"><article class="inner-card page-card service-tile"><img src="/bunyan-service-roof.jpg" alt="مثال توضيحي: عزل الأسطح" decoding="async" loading="lazy"><div><h3><a href="/roof-insulation.html">عزل الأسطح</a></h3><p>عزل مائي وحراري للأسطح في الرياض يبدأ من فحص السطح والميول والشقوق، ثم اختيار النظام المناسب للمبنى.</p><a class="editor-link" href="/roof-insulation.html" aria-label="تفاصيل عزل الأسطح">تفاصيل الخدمة <span aria-hidden="true">←</span></a></div></article><article class="inner-card page-card service-tile"><img src="/bunyan-service-foam.jpg" alt="مثال توضيحي: عزل الفوم" decoding="async" loading="lazy"><div><h3><a href="/foam-insulation.html">عزل الفوم</a></h3><p>رش فوم البولي يوريثان للأسطح في الرياض: نراجع حالة السطح، ونحدد السماكة والحماية المناسبة حسب ظروف المبنى.</p><a class="editor-link" href="/foam-insulation.html" aria-label="تفاصيل عزل الفوم">تفاصيل الخدمة <span aria-hidden="true">←</span></a></div></article><article class="inner-card page-card service-tile"><img src="/bunyan-service-leak.jpg" alt="مثال توضيحي: كشف تسربات المياه" decoding="async" loading="lazy"><div><h3><a href="/leak-detection.html">كشف تسربات المياه</a></h3><p>نتتبّع آثار الرطوبة والمياه في الرياض لتحديد مصدر التسرب قبل اختيار الإصلاح وترميم المكان المتضرر.</p><a class="editor-link" href="/leak-detection.html" aria-label="تفاصيل كشف تسربات المياه">تفاصيل الخدمة <span aria-hidden="true">←</span></a></div></article><article class="inner-card page-card service-tile"><img src="/bunyan-service-tank.jpg" alt="مثال توضيحي: عزل خزانات المياه" decoding="async" loading="lazy"><div><h3><a href="/tank-insulation.html">عزل خزانات المياه</a></h3><p>نعاين الخزان ونراجع مصدر النقص أو الرطوبة قبل اختيار العزل الداخلي أو الخارجي حسب حالة الخزان.</p><a class="editor-link" href="/tank-insulation.html" aria-label="تفاصيل عزل خزانات المياه">تفاصيل الخدمة <span aria-hidden="true">←</span></a></div></article><article class="inner-card page-card service-tile"><img src="/bunyan-service-restoration.jpg" alt="مثال توضيحي: ترميم المباني" decoding="async" loading="lazy"><div><h3><a href="/restoration.html">ترميم المباني</a></h3><p>ترميم آثار الرطوبة والتقشر والشقوق في الرياض يبدأ بفحص السبب ومعالجته قبل إعادة تجهيز السطح والتشطيب.</p><a class="editor-link" href="/restoration.html" aria-label="تفاصيل ترميم المباني">تفاصيل الخدمة <span aria-hidden="true">←</span></a></div></article></div></section><section class="page-block"><h2>الفرق بين العزل المائي والحراري</h2><div class="service-cards"><section class="inner-card page-card"><h3>العزل المائي</h3><p>يمنع مرور المياه عبر نقاط الضعف، ويختلف نظامه بين السطح والخزان.</p></section><section class="inner-card page-card"><h3>العزل الحراري</h3><p>يقلل انتقال الحرارة إلى الداخل. يعتمد الاختيار على حالة السطح وكيفية استخدام المبنى.</p></section></div></section><aside class="inner-card inner-cta page-card"><div><h2>غير متأكد أي خدمة تحتاج؟</h2><p>صف لنا ما لاحظته وسنبدأ بتحديد الفحص المناسب.</p></div><a class="btn btn-primary" href="https://wa.me/966544404693">تواصل على واتساب</a></aside></div></div>
+<div class="inner-content inner-shell"><div class="container page-stack"><section class="page-block"><h2>اختر الخدمة بحسب حالة المبنى</h2><p class="page-lead">خمس خدمات، من الوقاية على السطح والخزان إلى كشف مصدر التسرب ومعالجة أثره.</p><div class="service-cards service-listing"><article class="inner-card page-card service-tile"><img width="777" height="511" src="/bunyan-service-roof.webp" alt="مثال توضيحي: عزل الأسطح" decoding="async" loading="lazy"><div><h3><a href="/roof-insulation.html">عزل الأسطح</a></h3><p>عزل مائي وحراري للأسطح في الرياض يبدأ من فحص السطح والميول والشقوق، ثم اختيار النظام المناسب للمبنى.</p><a class="editor-link" href="/roof-insulation.html" aria-label="تفاصيل عزل الأسطح">تفاصيل الخدمة <span aria-hidden="true">←</span></a></div></article><article class="inner-card page-card service-tile"><img width="1280" height="698" src="/bunyan-service-foam.webp" alt="مثال توضيحي: عزل الفوم" decoding="async" loading="lazy"><div><h3><a href="/foam-insulation.html">عزل الفوم</a></h3><p>رش فوم البولي يوريثان للأسطح في الرياض: نراجع حالة السطح، ونحدد السماكة والحماية المناسبة حسب ظروف المبنى.</p><a class="editor-link" href="/foam-insulation.html" aria-label="تفاصيل عزل الفوم">تفاصيل الخدمة <span aria-hidden="true">←</span></a></div></article><article class="inner-card page-card service-tile"><img width="1280" height="704" src="/bunyan-service-leak.webp" alt="مثال توضيحي: كشف تسربات المياه" decoding="async" loading="lazy"><div><h3><a href="/leak-detection.html">كشف تسربات المياه</a></h3><p>نتتبّع آثار الرطوبة والمياه في الرياض لتحديد مصدر التسرب قبل اختيار الإصلاح وترميم المكان المتضرر.</p><a class="editor-link" href="/leak-detection.html" aria-label="تفاصيل كشف تسربات المياه">تفاصيل الخدمة <span aria-hidden="true">←</span></a></div></article><article class="inner-card page-card service-tile"><img width="588" height="321" src="/bunyan-service-tank.webp" alt="مثال توضيحي: عزل خزانات المياه" decoding="async" loading="lazy"><div><h3><a href="/tank-insulation.html">عزل خزانات المياه</a></h3><p>نعاين الخزان ونراجع مصدر النقص أو الرطوبة قبل اختيار العزل الداخلي أو الخارجي حسب حالة الخزان.</p><a class="editor-link" href="/tank-insulation.html" aria-label="تفاصيل عزل خزانات المياه">تفاصيل الخدمة <span aria-hidden="true">←</span></a></div></article><article class="inner-card page-card service-tile"><img width="614" height="442" src="/bunyan-service-restoration.webp" alt="مثال توضيحي: ترميم المباني" decoding="async" loading="lazy"><div><h3><a href="/restoration.html">ترميم المباني</a></h3><p>ترميم آثار الرطوبة والتقشر والشقوق في الرياض يبدأ بفحص السبب ومعالجته قبل إعادة تجهيز السطح والتشطيب.</p><a class="editor-link" href="/restoration.html" aria-label="تفاصيل ترميم المباني">تفاصيل الخدمة <span aria-hidden="true">←</span></a></div></article></div></section><section class="page-block"><h2>الفرق بين العزل المائي والحراري</h2><div class="service-cards"><section class="inner-card page-card"><h3>العزل المائي</h3><p>يمنع مرور المياه عبر نقاط الضعف، ويختلف نظامه بين السطح والخزان.</p></section><section class="inner-card page-card"><h3>العزل الحراري</h3><p>يقلل انتقال الحرارة إلى الداخل. يعتمد الاختيار على حالة السطح وكيفية استخدام المبنى.</p></section></div></section><aside class="inner-card inner-cta page-card"><div><h2>غير متأكد أي خدمة تحتاج؟</h2><p>صف لنا ما لاحظته وسنبدأ بتحديد الفحص المناسب.</p></div><a class="btn btn-primary" href="https://wa.me/966544404693">تواصل على واتساب</a></aside></div></div>
 </main>
 {% include_relative _bunyan-footer.html %}
 </body>

@@ -1,26 +1,28 @@
 ---
+layout: null
 ---
 <!doctype html>
 <html class="lang-ar" dir="rtl" lang="ar">
 <head>
+{% include_relative _bunyan-seo-head.html %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#073b25">
+<meta name="theme-color" content="#153C32">
 <title>مقالات العزل وكشف التسربات | بنيان العزل</title>
 <meta name="description" content="أدلة عملية من بنيان العزل عن عزل الأسطح بالفوم، وعزل خزانات المياه، والتعامل مع الرطوبة وتسربات المياه في الرياض.">
-<link rel="canonical" href="https://al-bunyan.github.io/articles.html">
+<link rel="canonical" href="{{ site.bunyan_origin }}/articles.html">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://al-bunyan.github.io/articles.html">
+<meta property="og:url" content="{{ site.bunyan_origin }}/articles.html">
 <meta property="og:title" content="مقالات العزل وكشف التسربات | بنيان العزل">
 <meta property="og:description" content="أدلة عملية من بنيان العزل عن عزل الأسطح بالفوم، وعزل خزانات المياه، والتعامل مع الرطوبة وتسربات المياه في الرياض.">
-<meta property="og:image" content="https://al-bunyan.github.io/building.jpg">
+<meta property="og:image" content="{{ site.bunyan_origin }}/building.jpg">
 <meta property="og:image:alt" content="واجهة مبنى">
 <meta property="og:locale" content="ar_SA">
 <meta property="og:site_name" content="بنيان العزل">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="مقالات العزل وكشف التسربات | بنيان العزل">
 <meta name="twitter:description" content="أدلة عملية من بنيان العزل عن عزل الأسطح بالفوم، وعزل خزانات المياه، والتعامل مع الرطوبة وتسربات المياه في الرياض.">
-<meta name="twitter:image" content="https://al-bunyan.github.io/building.jpg">
+<meta name="twitter:image" content="{{ site.bunyan_origin }}/building.jpg">
 <meta name="twitter:image:alt" content="واجهة مبنى">
 <script type="application/ld+json">
 {
@@ -28,20 +30,24 @@
   "@type": "CollectionPage",
   "name": "مقالات العزل وكشف التسربات | بنيان العزل",
   "description": "أدلة عملية من بنيان العزل عن عزل الأسطح بالفوم، وعزل خزانات المياه، والتعامل مع الرطوبة وتسربات المياه في الرياض.",
-  "url": "https://al-bunyan.github.io/articles.html",
+  "url": "{{ site.bunyan_origin }}/articles.html",
   "inLanguage": "ar-SA",
   "publisher": {
-    "@id": "https://al-bunyan.github.io/#bunyan"
+    "@id": "{{ site.bunyan_origin }}/#bunyan"
   }
 }
 </script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/bunyan-site.css">
+<link rel="stylesheet" href="/bunyan-design.css">
 <script src="/bunyan-inner.js" defer></script>
+<script src="/bunyan-experience.js" defer></script>
+<script src="/bunyan-tracking.js" defer></script>
 </head>
 <body>
+{% include_relative _bunyan-gtm-body.html %}
 <a class="skip-link" href="#main-content">تخطى إلى المحتوى الرئيسي</a>
 {% include_relative _bunyan-header.html %}
 <main id="main-content" class="motion-main">
@@ -57,15 +63,17 @@
 </div>
 {% assign published_pages = site.pages | where: 'bunyan_article', true | sort: 'publication_date' | reverse %}
 {% assign has_articles = false %}
-<div class="article-grid">
+<div data-filter-root="articles"><div class="filter-tools" data-filter-tools="articles" hidden><div class="filter-pills" role="group" aria-label="تصفية المقالات حسب الخدمة"><button type="button" class="filter-pill" data-filter="all" aria-pressed="true">الكل</button><button type="button" class="filter-pill" data-filter="roof" aria-pressed="false">الأسطح والفوم</button><button type="button" class="filter-pill" data-filter="tank" aria-pressed="false">الخزانات</button><button type="button" class="filter-pill" data-filter="leak" aria-pressed="false">التسربات</button></div><p class="filter-empty" data-filter-empty role="status" hidden>لا توجد نتائج مطابقة.</p></div><div class="article-grid">
 {% for entry in published_pages %}
 {% assign has_articles = true %}
-<article class="inner-card article-tile">
-<div class="article-kicker"><span>{{ entry.article_category | escape }}</span><time datetime="{{ entry.publication_date | escape }}">{{ entry.publication_date | escape }}</time></div>
+<article class="inner-card article-tile{% if forloop.first %} featured-article{% endif %}" data-filter-item="{{ entry.article_topic | default: 'general' | escape }}">
+{% if entry.article_cover %}<img class="article-cover" src="{{ entry.article_cover | escape }}" width="720" height="405" loading="lazy" decoding="async" alt="صورة توضيحية لموضوع المقال">{% endif %}
+<div class="article-card-copy">{% if forloop.first %}<span class="media-role">أحدث دليل</span>{% endif %}
+<div class="article-kicker"><span>{{ entry.article_category | escape }}</span><time datetime="{{ entry.publication_date | escape }}">{{ entry.publication_date | escape }}</time>{% if entry.article_minutes %}<span>قراءة {{ entry.article_minutes }} دقيقة تقريباً</span>{% endif %}</div>
 <h3><a href="{{ entry.url | escape }}">{{ entry.article_title | escape }}</a></h3>
 <p>{{ entry.article_description | escape }}</p>
 <a class="editor-link article-read" href="{{ entry.url | escape }}" aria-label="اقرأ المقال: {{ entry.article_title | escape }}">اقرأ المقال <span aria-hidden="true">←</span></a>
-</article>
+</div></article>
 {% endfor %}
 {%- capture entry_names -%}{%- for entry in site.data.articles -%}{{ entry[0] }}|{%- endfor -%}{%- endcapture -%}
 {% assign entries = entry_names | split: '|' | sort | reverse %}
@@ -73,7 +81,7 @@
 {% assign article = site.data.articles[entry_name] %}
 {% if article.published == true and article.title and article.body %}
 {% assign has_articles = true %}
-<article class="inner-card article-tile" id="{{ entry_name | escape }}">
+<article class="inner-card article-tile" data-filter-item="archive" id="{{ entry_name | escape }}">
 <div class="article-kicker"><span>من الأرشيف</span>{% if article.date %}<time datetime="{{ article.date | escape }}">{{ article.date | escape }}</time>{% endif %}</div>
 <h3>{{ article.title | escape }}</h3>
 {% if article.summary and article.summary != empty %}<p>{{ article.summary | escape }}</p>{% endif %}
@@ -85,7 +93,7 @@
 {% unless has_articles %}
 <div class="inner-card article-empty"><p>لا توجد مقالات منشورة بعد. إلى أن ننشر أول مقال، يمكنك البدء من صفحات الخدمات أعلاه.</p></div>
 {% endunless %}
-</div></section>
+</div></div></section>
 </main>
 {% include_relative _bunyan-footer.html %}
 

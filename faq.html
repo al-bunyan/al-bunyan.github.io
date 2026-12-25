@@ -4,24 +4,25 @@ layout: null
 <!doctype html>
 <html class="lang-ar" dir="rtl" lang="ar">
 <head>
+{% include_relative _bunyan-seo-head.html %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#073b25">
+<meta name="theme-color" content="#153C32">
 <title>الأسئلة الشائعة عن العزل وكشف التسربات | بنيان العزل</title>
 <meta name="description" content="إجابات عن الفرق بين العزل المائي والحراري، اختيار الفوم، نقص ماء الخزان، وبقع الرطوبة قبل طلب المعاينة.">
-<link rel="canonical" href="https://al-bunyan.github.io/faq.html">
+<link rel="canonical" href="{{ site.bunyan_origin }}/faq.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="الأسئلة الشائعة عن العزل وكشف التسربات | بنيان العزل">
 <meta property="og:description" content="إجابات عن الفرق بين العزل المائي والحراري، اختيار الفوم، نقص ماء الخزان، وبقع الرطوبة قبل طلب المعاينة.">
-<meta property="og:url" content="https://al-bunyan.github.io/faq.html">
-<meta property="og:image" content="https://al-bunyan.github.io/building.jpg">
+<meta property="og:url" content="{{ site.bunyan_origin }}/faq.html">
+<meta property="og:image" content="{{ site.bunyan_origin }}/building.jpg">
 <meta property="og:locale" content="ar_SA">
 <meta property="og:site_name" content="بنيان العزل">
 <meta property="og:image:alt" content="صورة توضيحية: الأسئلة الشائعة">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="الأسئلة الشائعة عن العزل وكشف التسربات | بنيان العزل">
 <meta name="twitter:description" content="إجابات عن الفرق بين العزل المائي والحراري، اختيار الفوم، نقص ماء الخزان، وبقع الرطوبة قبل طلب المعاينة.">
-<meta name="twitter:image" content="https://al-bunyan.github.io/building.jpg">
+<meta name="twitter:image" content="{{ site.bunyan_origin }}/building.jpg">
 <meta name="twitter:image:alt" content="صورة توضيحية: الأسئلة الشائعة">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -30,11 +31,11 @@ layout: null
       "@type": "WebPage",
       "name": "الأسئلة الشائعة",
       "description": "إجابات عن الفرق بين العزل المائي والحراري، اختيار الفوم، نقص ماء الخزان، وبقع الرطوبة قبل طلب المعاينة.",
-      "url": "https://al-bunyan.github.io/faq.html",
+      "url": "{{ site.bunyan_origin }}/faq.html",
       "inLanguage": "ar-SA",
-      "image": "https://al-bunyan.github.io/building.jpg",
+      "image": "{{ site.bunyan_origin }}/building.jpg",
       "publisher": {
-        "@id": "https://al-bunyan.github.io/#bunyan"
+        "@id": "{{ site.bunyan_origin }}/#bunyan"
       }
     },
     {
@@ -44,13 +45,13 @@ layout: null
           "@type": "ListItem",
           "position": 1,
           "name": "الرئيسية",
-          "item": "https://al-bunyan.github.io/"
+          "item": "{{ site.bunyan_origin }}/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "الأسئلة الشائعة",
-          "item": "https://al-bunyan.github.io/faq.html"
+          "item": "{{ site.bunyan_origin }}/faq.html"
         }
       ]
     }
@@ -58,16 +59,20 @@ layout: null
 }</script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/bunyan-site.css">
+<link rel="stylesheet" href="/bunyan-design.css">
 <script src="/bunyan-inner.js" defer></script>
+<script src="/bunyan-experience.js" defer></script>
+<script src="/bunyan-tracking.js" defer></script>
 </head>
 <body>
+{% include_relative _bunyan-gtm-body.html %}
 <a class="skip-link" href="#main-content">تخطى إلى المحتوى الرئيسي</a>
 {% include_relative _bunyan-header.html %}
 <main id="main-content" class="motion-main">
 <section class="inner-hero page-hero"><div class="container page-hero-grid"><div class="page-hero-copy"><div class="crumb"><a href="/">الرئيسية</a><span aria-hidden="true">‹</span><span aria-current="page">الأسئلة الشائعة</span></div><h1>الأسئلة الشائعة</h1><p class="inner-lead">إجابات عن الفرق بين العزل المائي والحراري، اختيار الفوم، نقص ماء الخزان، وبقع الرطوبة قبل طلب المعاينة.</p></div></div></section>
-<div class="inner-content inner-shell"><div class="container page-stack"><section class="page-block"><h2>قبل طلب المعاينة</h2><div class="page-questions"><details class="inner-card page-card question-card"><summary>ما الفرق بين العزل المائي والحراري؟</summary><p>المائي يمنع مرور المياه. الحراري يقلل انتقال الحرارة. اختيار طبقة واحدة أو أكثر يعتمد على المشكلة والسطح.</p></details><details class="inner-card page-card question-card"><summary>هل عزل الفوم مناسب لكل الأسطح؟</summary><p>تتغير ملاءمة الفوم حسب حالة السطح واستخدامه والتعرّض للشمس. تتم المعاينة قبل اختيار النظام.</p></details><details class="inner-card page-card question-card"><summary>هل نقص المياه يعني أن الخزان يحتاج عزلاً؟</summary><p>ليس بالضرورة. قد يكون النقص من الخزان أو التوصيلات. يُحدد المصدر قبل معالجة الخزان أو استخدام مادة عزل.</p></details><details class="inner-card page-card question-card"><summary>هل مكان بقعة الرطوبة هو مكان التسرب؟</summary><p>قد تنتقل المياه داخل السقف أو الجدار قبل ظهور الأثر. لذلك يُفحص المصدر المحتمل قبل الدهان أو الترميم.</p></details><details class="inner-card page-card question-card"><summary>ما البيانات التي تساعد قبل المعاينة؟</summary><p>الحي، نوع الخدمة، وصف المشكلة، المساحة التقريبية أو نوع الخزان، والصور إذا توفرت.</p></details><details class="inner-card page-card question-card"><summary>هل يشمل العمل مراجعة عند التسليم؟</summary><p>تتم المراجعة ضمن نطاق الخدمة المتفق عليه، وتُحدد أي متابعة إضافية في اتفاق العمل.</p></details></div></section><section class="page-block"><h2>اقرأ عن الخدمة</h2><div class="article-topics"><a href="/roof-insulation.html">عزل الأسطح</a><a href="/foam-insulation.html">عزل الفوم</a><a href="/tank-insulation.html">عزل خزانات المياه</a><a href="/leak-detection.html">كشف تسربات المياه</a><a href="/restoration.html">ترميم المباني</a></div></section></div></div>
+<div class="inner-content inner-shell"><div class="container page-stack"><section class="page-block"><h2>قبل طلب المعاينة</h2><div data-filter-root="faq"><div class="filter-tools" data-filter-tools="faq" hidden><div class="filter-pills" role="group" aria-label="تصفية الأسئلة حسب الخدمة"><button type="button" class="filter-pill" data-filter="all" aria-pressed="true">الكل</button><button type="button" class="filter-pill" data-filter="roof" aria-pressed="false">الأسطح والفوم</button><button type="button" class="filter-pill" data-filter="tank" aria-pressed="false">خزانات المياه</button><button type="button" class="filter-pill" data-filter="leak" aria-pressed="false">كشف التسربات</button><button type="button" class="filter-pill" data-filter="process" aria-pressed="false">المعاينة والتسليم</button></div><p class="filter-empty" data-filter-empty role="status" hidden>لا توجد نتائج مطابقة.</p></div><div class="faq-search" hidden data-faq-search><label for="faq-query">ابحث في الأسئلة</label><input id="faq-query" type="search" autocomplete="off" placeholder="مثال: الفوم، الرطوبة، الخزان"></div><div class="faq-groups"><section class="faq-group page-block" data-filter-item="roof"><h3>الأسطح والفوم</h3><div class="page-questions"><details class="inner-card page-card question-card"><summary>ما الفرق بين العزل المائي والحراري؟</summary><p>المائي يمنع مرور المياه. الحراري يقلل انتقال الحرارة. اختيار طبقة واحدة أو أكثر يعتمد على المشكلة والسطح.</p></details><details class="inner-card page-card question-card"><summary>هل عزل الفوم مناسب لكل الأسطح؟</summary><p>تتغير ملاءمة الفوم حسب حالة السطح واستخدامه والتعرّض للشمس. تتم المعاينة قبل اختيار النظام.</p></details></div><a class="editor-link" href="/roof-insulation.html">اقرأ عن عزل الأسطح</a></section><section class="faq-group page-block" data-filter-item="tank"><h3>خزانات المياه</h3><div class="page-questions"><details class="inner-card page-card question-card"><summary>هل نقص المياه يعني أن الخزان يحتاج عزلاً؟</summary><p>ليس بالضرورة. قد يكون النقص من الخزان أو التوصيلات. يُحدد المصدر قبل معالجة الخزان أو استخدام مادة عزل.</p></details></div><a class="editor-link" href="/tank-insulation.html">اقرأ عن عزل خزانات المياه</a></section><section class="faq-group page-block" data-filter-item="leak"><h3>كشف التسربات</h3><div class="page-questions"><details class="inner-card page-card question-card"><summary>هل مكان بقعة الرطوبة هو مكان التسرب؟</summary><p>قد تنتقل المياه داخل السقف أو الجدار قبل ظهور الأثر. لذلك يُفحص المصدر المحتمل قبل الدهان أو الترميم.</p></details></div><a class="editor-link" href="/leak-detection.html">اقرأ عن كشف تسربات المياه</a></section><section class="faq-group page-block" data-filter-item="process"><h3>المعاينة والتسليم</h3><div class="page-questions"><details class="inner-card page-card question-card"><summary>ما البيانات التي تساعد قبل المعاينة؟</summary><p>الحي، نوع الخدمة، وصف المشكلة، المساحة التقريبية أو نوع الخزان، والصور إذا توفرت.</p></details><details class="inner-card page-card question-card"><summary>هل يشمل العمل مراجعة عند التسليم؟</summary><p>تتم المراجعة ضمن نطاق الخدمة المتفق عليه، وتُحدد أي متابعة إضافية في اتفاق العمل.</p></details></div><a class="editor-link" href="/process.html">اقرأ عن رحلة العمل</a></section></div></div></section><section class="page-block"><h2>اقرأ عن الخدمة</h2><div class="article-topics"><a href="/roof-insulation.html">عزل الأسطح</a><a href="/foam-insulation.html">عزل الفوم</a><a href="/tank-insulation.html">عزل خزانات المياه</a><a href="/leak-detection.html">كشف تسربات المياه</a><a href="/restoration.html">ترميم المباني</a></div></section></div></div>
 </main>
 {% include_relative _bunyan-footer.html %}
 </body>

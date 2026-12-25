@@ -6,18 +6,20 @@ layout: null
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#073b25">
+<meta name="theme-color" content="#153C32">
 <title>لوحة المقالات | بنيان العزل</title>
 <meta name="description" content="اكتب مقالاً جديداً، راجعه، ثم انشره على موقع بنيان العزل.">
 <meta name="robots" content="noindex,nofollow">
-<link rel="canonical" href="https://al-bunyan.github.io/admin.html">
+<link rel="canonical" href="{{ site.bunyan_origin }}/admin.html">
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/bunyan-site.css">
+<link rel="stylesheet" href="/bunyan-design.css">
 <script src="/bunyan-inner.js" defer></script>
+<script src="/bunyan-experience.js" defer></script>
 </head>
-<body>
+<body data-site-origin="{{ site.bunyan_origin | escape }}">
 <a class="skip-link" href="#main-content">تخطى إلى المحتوى الرئيسي</a>
 {% include_relative _bunyan-header.html %}
 <main id="main-content">

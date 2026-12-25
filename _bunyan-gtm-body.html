@@ -1,0 +1,8 @@
+{%- capture bunyan_gtm_id -%}{%- include_relative _bunyan-gtm-id.html -%}{%- endcapture -%}
+{%- assign bunyan_gtm_id = bunyan_gtm_id | strip -%}
+{%- if bunyan_gtm_id != '' and page.url != '/admin.html' -%}
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe title="Google Tag Manager" src="https://www.googletagmanager.com/ns.html?id={{ bunyan_gtm_id }}"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+{%- endif -%}

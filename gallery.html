@@ -4,24 +4,25 @@ layout: null
 <!doctype html>
 <html class="lang-ar" dir="rtl" lang="ar">
 <head>
+{% include_relative _bunyan-seo-head.html %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#073b25">
+<meta name="theme-color" content="#153C32">
 <title>معرض صور العزل والترميم | بنيان العزل</title>
 <meta name="description" content="صور توضيحية لأنظمة عزل الأسطح وتطبيقات الفوم وحماية الخزانات والترميم، مع روابط لكل خدمة.">
-<link rel="canonical" href="https://al-bunyan.github.io/gallery.html">
+<link rel="canonical" href="{{ site.bunyan_origin }}/gallery.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="معرض صور العزل والترميم | بنيان العزل">
 <meta property="og:description" content="صور توضيحية لأنظمة عزل الأسطح وتطبيقات الفوم وحماية الخزانات والترميم، مع روابط لكل خدمة.">
-<meta property="og:url" content="https://al-bunyan.github.io/gallery.html">
-<meta property="og:image" content="https://al-bunyan.github.io/bunyan-project-01.jpg">
+<meta property="og:url" content="{{ site.bunyan_origin }}/gallery.html">
+<meta property="og:image" content="{{ site.bunyan_origin }}/bunyan-project-01.jpg">
 <meta property="og:locale" content="ar_SA">
 <meta property="og:site_name" content="بنيان العزل">
 <meta property="og:image:alt" content="صورة توضيحية: معرض الصور">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="معرض صور العزل والترميم | بنيان العزل">
 <meta name="twitter:description" content="صور توضيحية لأنظمة عزل الأسطح وتطبيقات الفوم وحماية الخزانات والترميم، مع روابط لكل خدمة.">
-<meta name="twitter:image" content="https://al-bunyan.github.io/bunyan-project-01.jpg">
+<meta name="twitter:image" content="{{ site.bunyan_origin }}/bunyan-project-01.jpg">
 <meta name="twitter:image:alt" content="صورة توضيحية: معرض الصور">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -30,11 +31,11 @@ layout: null
       "@type": "CollectionPage",
       "name": "معرض الصور",
       "description": "صور توضيحية لأنظمة عزل الأسطح وتطبيقات الفوم وحماية الخزانات والترميم، مع روابط لكل خدمة.",
-      "url": "https://al-bunyan.github.io/gallery.html",
+      "url": "{{ site.bunyan_origin }}/gallery.html",
       "inLanguage": "ar-SA",
-      "image": "https://al-bunyan.github.io/bunyan-project-01.jpg",
+      "image": "{{ site.bunyan_origin }}/bunyan-project-01.jpg",
       "publisher": {
-        "@id": "https://al-bunyan.github.io/#bunyan"
+        "@id": "{{ site.bunyan_origin }}/#bunyan"
       }
     },
     {
@@ -44,13 +45,13 @@ layout: null
           "@type": "ListItem",
           "position": 1,
           "name": "الرئيسية",
-          "item": "https://al-bunyan.github.io/"
+          "item": "{{ site.bunyan_origin }}/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "معرض الصور",
-          "item": "https://al-bunyan.github.io/gallery.html"
+          "item": "{{ site.bunyan_origin }}/gallery.html"
         }
       ]
     }
@@ -58,17 +59,22 @@ layout: null
 }</script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/bunyan-site.css">
+<link rel="stylesheet" href="/bunyan-design.css">
 <script src="/bunyan-inner.js" defer></script>
+<script src="/bunyan-experience.js" defer></script>
+<script src="/bunyan-tracking.js" defer></script>
 </head>
 <body>
+{% include_relative _bunyan-gtm-body.html %}
 <a class="skip-link" href="#main-content">تخطى إلى المحتوى الرئيسي</a>
 {% include_relative _bunyan-header.html %}
 <main id="main-content" class="motion-main">
 <section class="inner-hero page-hero"><div class="container page-hero-grid"><div class="page-hero-copy"><div class="crumb"><a href="/">الرئيسية</a><span aria-hidden="true">‹</span><span aria-current="page">معرض الصور</span></div><h1>معرض الصور</h1><p class="inner-lead">صور توضيحية لأنظمة عزل الأسطح وتطبيقات الفوم وحماية الخزانات والترميم، مع روابط لكل خدمة.</p></div></div></section>
-<div class="inner-content inner-shell"><div class="container page-stack"><section class="page-block"><h2>أمثلة لأنظمة العزل والترميم</h2><p class="page-lead">الصور للتوضيح، ولا تُعرض باعتبارها توثيقاً لمشاريع عملاء.</p><div class="service-cards gallery-grid"><figure class="inner-card page-card gallery-tile"><img src="/bunyan-project-01.jpg" alt="مثال توضيحي: أنظمة عزل الأسطح" decoding="async" loading="lazy"><figcaption><a class="editor-link" href="/roof-insulation.html">أنظمة عزل الأسطح</a></figcaption></figure><figure class="inner-card page-card gallery-tile"><img src="/bunyan-project-02.jpg" alt="مثال توضيحي: تطبيقات عزل الفوم" decoding="async" loading="lazy"><figcaption><a class="editor-link" href="/foam-insulation.html">تطبيقات عزل الفوم</a></figcaption></figure><figure class="inner-card page-card gallery-tile"><img src="/bunyan-project-03.jpg" alt="مثال توضيحي: حماية الخزانات" decoding="async" loading="lazy"><figcaption><a class="editor-link" href="/tank-insulation.html">حماية الخزانات</a></figcaption></figure><figure class="inner-card page-card gallery-tile"><img src="/bunyan-project-04.jpg" alt="مثال توضيحي: معالجة التشققات والتشطيب" decoding="async" loading="lazy"><figcaption><a class="editor-link" href="/restoration.html">معالجة التشققات والتشطيب</a></figcaption></figure></div></section></div></div>
-</main>
+<div class="inner-content inner-shell"><div class="container page-stack"><section class="page-block"><h2>مراجع حسب نوع الخدمة</h2><p class="page-lead">الصور للتوضيح، ولا تُعرض باعتبارها توثيقاً لمشاريع عملاء.</p><div data-filter-root="gallery"><div class="filter-tools" data-filter-tools="gallery" hidden><div class="filter-pills" role="group" aria-label="تصفية المراجع حسب الخدمة"><button type="button" class="filter-pill" data-filter="all" aria-pressed="true">الكل</button><button type="button" class="filter-pill" data-filter="roof" aria-pressed="false">الأسطح</button><button type="button" class="filter-pill" data-filter="foam" aria-pressed="false">الفوم</button><button type="button" class="filter-pill" data-filter="tank" aria-pressed="false">الخزانات</button><button type="button" class="filter-pill" data-filter="restoration" aria-pressed="false">الترميم</button></div><p class="filter-empty" data-filter-empty role="status" hidden>لا توجد نتائج مطابقة.</p></div><div class="service-cards gallery-grid"><figure class="inner-card page-card gallery-tile" data-filter-item="roof"><a class="gallery-open" href="/bunyan-project-01.webp" data-gallery-image aria-label="تكبير الصورة: أنظمة عزل الأسطح"><img width="800" height="450" src="/bunyan-project-01.webp" alt="مثال توضيحي: أنظمة عزل الأسطح" decoding="async" loading="lazy"><span aria-hidden="true">⤢</span></a><figcaption><span class="media-role">مرجع توضيحي</span><h3><a class="editor-link" href="/roof-insulation.html">أنظمة عزل الأسطح</a></h3><p>طبقات السطح ونقاط التقاء العزل بالمصارف والحواف.</p></figcaption></figure><figure class="inner-card page-card gallery-tile" data-filter-item="foam"><a class="gallery-open" href="/bunyan-project-02.webp" data-gallery-image aria-label="تكبير الصورة: تطبيقات عزل الفوم"><img width="1280" height="719" src="/bunyan-project-02.webp" alt="مثال توضيحي: تطبيقات عزل الفوم" decoding="async" loading="lazy"><span aria-hidden="true">⤢</span></a><figcaption><span class="media-role">مرجع توضيحي</span><h3><a class="editor-link" href="/foam-insulation.html">تطبيقات عزل الفوم</a></h3><p>مثال بصري على تطبيق طبقة العزل الحراري على السطح.</p></figcaption></figure><figure class="inner-card page-card gallery-tile" data-filter-item="tank"><a class="gallery-open" href="/bunyan-project-03.webp" data-gallery-image aria-label="تكبير الصورة: حماية الخزانات"><img width="588" height="441" src="/bunyan-project-03.webp" alt="مثال توضيحي: حماية الخزانات" decoding="async" loading="lazy"><span aria-hidden="true">⤢</span></a><figcaption><span class="media-role">مرجع توضيحي</span><h3><a class="editor-link" href="/tank-insulation.html">حماية الخزانات</a></h3><p>صورة توضيحية لتشطيب سطح الخزان من الداخل، وليست مواصفة لنوع المادة.</p></figcaption></figure><figure class="inner-card page-card gallery-tile" data-filter-item="restoration"><a class="gallery-open" href="/bunyan-project-04.webp" data-gallery-image aria-label="تكبير الصورة: معالجة التشققات والتشطيب"><img width="654" height="458" src="/bunyan-project-04.webp" alt="مثال توضيحي: معالجة التشققات والتشطيب" decoding="async" loading="lazy"><span aria-hidden="true">⤢</span></a><figcaption><span class="media-role">مرجع توضيحي</span><h3><a class="editor-link" href="/restoration.html">معالجة التشققات والتشطيب</a></h3><p>مثال توضيحي على تجهيز الأسطح الداخلية للمعالجة أو التشطيب.</p></figcaption></figure></div></div></section></div></div>
+<div class="container gallery-followup"><section class="page-block gallery-comparison"><h2>قبل المعالجة وبعدها: مثال توضيحي</h2><div class="technical-grid"><figure class="technical-figure"><div class="technical-heading"><bdi lang="en">BUNYAN / M-01</bdi><span>رسم توضيحي</span></div><svg viewBox="0 0 440 270" aria-hidden="true" focusable="false"><path d="M27 63 H203 V208 H27Z M237 63 H413 V208 H237Z" fill="#203f35" stroke="#8db09b" stroke-width="2"/><path d="M47 91 H183 M47 135 H183 M47 180 H183 M256 91 H393 M256 135 H393 M256 180 H393" stroke="#82a18c" stroke-width="2"/><path d="M124 69 109 104 134 124 105 149 129 174 116 204" stroke="#efc780" stroke-width="4" fill="none"/><path d="M56 146 Q93 183 70 203 H29 V163Z" fill="#5e8580"/><path d="M325 69 312 103 337 124 308 149 332 174 319 204" stroke="#a8c78a" stroke-width="7" fill="none"/><g><circle cx="49" cy="46" r="16" fill="#f0d49b"/><text x="49" y="51" text-anchor="middle" fill="#183b31" font-size="13" font-family="sans-serif" font-weight="bold">01</text></g><g><circle cx="392" cy="46" r="16" fill="#f0d49b"/><text x="392" y="51" text-anchor="middle" fill="#183b31" font-size="13" font-family="sans-serif" font-weight="bold">02</text></g></svg><figcaption>قبل وبعد في رسم تعليمي يوضح الفكرة فقط. الصورتان ليستا توثيقاً لمشروع عميل.</figcaption></figure><div><h3>إصلاح السبب قبل تغطية الأثر</h3><p>يوضح المثال لماذا يسبق تقييم الرطوبة والشقوق واختيار الإصلاح أعمال الدهان. الرسم للتوضيح ولا يعود لمشروع موثق.</p><a class="editor-link" href="/restoration.html#restoration-schematic">شرح خطوات المعالجة</a></div></div></section></div>
+<dialog class="gallery-dialog" id="gallery-view" aria-labelledby="gallery-view-title"><div class="gallery-dialog-inner"><header><h2 id="gallery-view-title">صورة توضيحية</h2><button type="button" data-gallery-close aria-label="إغلاق الصورة">×</button></header><img id="gallery-view-image" alt="" hidden><p id="gallery-view-caption"></p></div></dialog></main>
 {% include_relative _bunyan-footer.html %}
 </body>
 </html>

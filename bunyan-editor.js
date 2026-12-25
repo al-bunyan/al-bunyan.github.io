@@ -5,14 +5,14 @@
   const review = get('article-review');
   const status = get('article-status');
   const downloadStatus = get('download-status');
-  const base = 'https://al-bunyan.github.io';
+  const base = document.body.dataset.siteOrigin;
   const brand = 'بنيان العزل';
   const brandId = `${base}/#bunyan`;
   const topics = {
-    general: { name: 'أدلة العزل', image: 'building.jpg', alt: 'واجهة مبنى', service: '/services.html', cta: 'خدمات بنيان العزل' },
-    foam: { name: 'عزل الأسطح والفوم', image: 'bunyan-service-foam.jpg', alt: 'صورة توضيحية لعزل الأسطح بالفوم', service: '/foam-insulation.html', cta: 'خدمة عزل الأسطح بالفوم' },
-    tank: { name: 'عزل الخزانات', image: 'bunyan-service-tank.jpg', alt: 'صورة توضيحية لخزان المياه', service: '/tank-insulation.html', cta: 'خدمة عزل خزانات المياه' },
-    leak: { name: 'كشف التسربات', image: 'bunyan-service-leak.jpg', alt: 'صورة توضيحية لفحص التسربات', service: '/leak-detection.html', cta: 'خدمة كشف تسربات المياه' },
+    general: { name: 'أدلة العزل', image: 'building.webp', alt: 'واجهة مبنى', service: '/services.html', cta: 'خدمات بنيان العزل' },
+    foam: { name: 'عزل الأسطح والفوم', image: 'bunyan-service-foam.webp', alt: 'صورة توضيحية لعزل الأسطح بالفوم', service: '/foam-insulation.html', cta: 'خدمة عزل الأسطح بالفوم' },
+    tank: { name: 'عزل الخزانات', image: 'bunyan-service-tank.webp', alt: 'صورة توضيحية لخزان المياه', service: '/tank-insulation.html', cta: 'خدمة عزل خزانات المياه' },
+    leak: { name: 'كشف التسربات', image: 'bunyan-service-leak.webp', alt: 'صورة توضيحية لفحص التسربات', service: '/leak-detection.html', cta: 'خدمة كشف تسربات المياه' },
   };
   let draft = null;
   const chars = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;', '{': '&#123;', '}': '&#125;' };
@@ -45,6 +45,8 @@
     return blocks;
   }
   function page(article) {
+    // GitHub Pages fills the trusted deployment origin when the exported article is built.
+    const originToken = "{{ site.bunyan_origin }}";
     const { title, description, blocks, date, filename, topic } = article;
     const canonical = `${base}/${filename}`;
     const titleTag = `${title} | ${brand}`;
@@ -61,13 +63,14 @@
       { '@type': 'ListItem', position: 3, name: title, item: canonical },
     ] };
     const fonts = Array.from(document.querySelectorAll('link[rel="preconnect"],link[href*="fonts.googleapis.com/css"]')).map(link => link.outerHTML).join('\n');
-    const fronts = { bunyan_article: true, publication_date: date, article_title: title, article_description: description, article_category: topic.name };
+    const fronts = { bunyan_article: true, publication_date: date, article_title: title, article_description: description, article_category: topic.name, article_topic: article.topicKey === 'foam' ? 'roof' : article.topicKey, article_cover: `/${topic.image}`, article_minutes: Math.max(1, Math.ceil(blocks.map(block => block.text).join(' ').split(/\s+/u).length / 215)) };
     return `---\nlayout: null\n${Object.entries(fronts).map(([key, text]) => `${key}: ${json(text)}`).join('\n')}\n---\n<!doctype html>
 <html class="lang-ar" lang="ar" dir="rtl">
 <head>
+{% include_relative _bunyan-seo-head.html %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#073b25">
+<meta name="theme-color" content="#153C32">
 <title>${esc(titleTag)}</title>
 <link rel="canonical" href="${canonical}">
 ${meta('name', { description, 'twitter:card': 'summary_large_image', 'twitter:title': titleTag, 'twitter:description': description, 'twitter:image': image, 'twitter:image:alt': topic.alt })}
@@ -75,24 +78,28 @@ ${meta('property', { 'og:type': 'article', 'og:title': titleTag, 'og:description
 <script type="application/ld+json">${json([structured, crumb])}</script>
 ${fonts}
 <link rel="stylesheet" href="/bunyan-site.css">
+<link rel="stylesheet" href="/bunyan-design.css">
 <script src="/bunyan-inner.js" defer></script>
+<script src="/bunyan-experience.js" defer></script>
+<script src="/bunyan-tracking.js" defer></script>
 </head>
 <body>
+{% include_relative _bunyan-gtm-body.html %}
 <a class="skip-link" href="#main-content">تخطى إلى المحتوى الرئيسي</a>
 {% include_relative _bunyan-header.html %}
 <main id="main-content" class="motion-main">
 <article>
 <header class="inner-hero page-hero"><div class="container page-hero-copy"><div class="crumb"><a href="/">الرئيسية</a><span aria-hidden="true">‹</span><a href="/articles.html">المقالات</a></div>
-<div class="article-kicker"><span>${esc(topic.name)}</span><time datetime="${date}">${date}</time><span>${brand}</span></div>
+<div class="article-kicker"><span>${esc(topic.name)}</span><time datetime="${date}">${date}</time><span class="reading-time">قراءة ${fronts.article_minutes} دقيقة تقريباً</span><span>${brand}</span></div>
 <h1>${esc(title)}</h1>${article.summary ? `<p class="inner-lead">${esc(article.summary)}</p>` : ''}</div></header>
-<div class="inner-content inner-shell"><div class="container article-list"><div class="article-prose">
+<div class="inner-content inner-shell"><div class="container article-list"><div class="article-prose editorial-prose">
 ${blocks.map(({type, text}) => `<${type}>${esc(text)}</${type}>`).join('\n')}
 </div><aside class="inner-card inner-cta" aria-label="روابط مرتبطة"><a class="editor-link" href="${topic.service}">${esc(topic.cta)}</a><a class="editor-link" href="/articles.html">كل المقالات</a></aside></div></div>
 </article>
 </main>
 {% include_relative _bunyan-footer.html %}
 </body>
-</html>\n`;
+</html>\n`.replaceAll(base, originToken);
   }
 
   for (const name of ['title', 'body']) {
@@ -118,7 +125,7 @@ ${blocks.map(({type, text}) => `<${type}>${esc(text)}</${type}>`).join('\n')}
     const topicKey = form.elements.category.value;
     const date = riyadhDate();
     const filename = `article-${topicKey}-${date}-${crypto.randomUUID().slice(0, 8)}.html`;
-    draft = { title, summary, blocks, date, filename, topic: topics[topicKey], description: summary || previewRange(plain(firstParagraph.text), 155) };
+    draft = { title, summary, blocks, date, filename, topicKey, topic: topics[topicKey], description: summary || previewRange(plain(firstParagraph.text), 155) };
     get('preview-title').textContent = title;
     get('preview-summary').textContent = summary;
     get('preview-summary').hidden = !summary;

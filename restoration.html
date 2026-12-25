@@ -4,38 +4,39 @@ layout: null
 <!doctype html>
 <html class="lang-ar" dir="rtl" lang="ar">
 <head>
+{% include_relative _bunyan-seo-head.html %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#073b25">
+<meta name="theme-color" content="#153C32">
 <title>ترميم المباني بالرياض | بنيان العزل</title>
 <meta name="description" content="ترميم آثار الرطوبة والتقشر والشقوق في الرياض يبدأ بفحص السبب ومعالجته قبل إعادة تجهيز السطح والتشطيب.">
-<link rel="canonical" href="https://al-bunyan.github.io/restoration.html">
+<link rel="canonical" href="{{ site.bunyan_origin }}/restoration.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ترميم المباني بالرياض | بنيان العزل">
 <meta property="og:description" content="ترميم آثار الرطوبة والتقشر والشقوق في الرياض يبدأ بفحص السبب ومعالجته قبل إعادة تجهيز السطح والتشطيب.">
-<meta property="og:url" content="https://al-bunyan.github.io/restoration.html">
-<meta property="og:image" content="https://al-bunyan.github.io/bunyan-service-restoration.jpg">
+<meta property="og:url" content="{{ site.bunyan_origin }}/restoration.html">
+<meta property="og:image" content="{{ site.bunyan_origin }}/bunyan-service-restoration.jpg">
 <meta property="og:locale" content="ar_SA">
 <meta property="og:site_name" content="بنيان العزل">
 <meta property="og:image:alt" content="صورة توضيحية: ترميم المباني بالرياض">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ترميم المباني بالرياض | بنيان العزل">
 <meta name="twitter:description" content="ترميم آثار الرطوبة والتقشر والشقوق في الرياض يبدأ بفحص السبب ومعالجته قبل إعادة تجهيز السطح والتشطيب.">
-<meta name="twitter:image" content="https://al-bunyan.github.io/bunyan-service-restoration.jpg">
+<meta name="twitter:image" content="{{ site.bunyan_origin }}/bunyan-service-restoration.jpg">
 <meta name="twitter:image:alt" content="صورة توضيحية: ترميم المباني بالرياض">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Service",
-      "@id": "https://al-bunyan.github.io/restoration.html#service",
+      "@id": "{{ site.bunyan_origin }}/restoration.html#service",
       "name": "ترميم المباني بالرياض",
       "serviceType": "ترميم المباني بالرياض",
       "description": "ترميم آثار الرطوبة والتقشر والشقوق في الرياض يبدأ بفحص السبب ومعالجته قبل إعادة تجهيز السطح والتشطيب.",
-      "url": "https://al-bunyan.github.io/restoration.html",
-      "image": "https://al-bunyan.github.io/bunyan-service-restoration.jpg",
+      "url": "{{ site.bunyan_origin }}/restoration.html",
+      "image": "{{ site.bunyan_origin }}/bunyan-service-restoration.jpg",
       "provider": {
-        "@id": "https://al-bunyan.github.io/#bunyan"
+        "@id": "{{ site.bunyan_origin }}/#bunyan"
       },
       "areaServed": {
         "@type": "City",
@@ -49,19 +50,19 @@ layout: null
           "@type": "ListItem",
           "position": 1,
           "name": "الرئيسية",
-          "item": "https://al-bunyan.github.io/"
+          "item": "{{ site.bunyan_origin }}/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "الخدمات",
-          "item": "https://al-bunyan.github.io/services.html"
+          "item": "{{ site.bunyan_origin }}/services.html"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "ترميم المباني بالرياض",
-          "item": "https://al-bunyan.github.io/restoration.html"
+          "item": "{{ site.bunyan_origin }}/restoration.html"
         }
       ]
     }
@@ -69,16 +70,20 @@ layout: null
 }</script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/bunyan-site.css">
+<link rel="stylesheet" href="/bunyan-design.css">
 <script src="/bunyan-inner.js" defer></script>
+<script src="/bunyan-experience.js" defer></script>
+<script src="/bunyan-tracking.js" defer></script>
 </head>
-<body>
+<body data-service-name="restoration">
+{% include_relative _bunyan-gtm-body.html %}
 <a class="skip-link" href="#main-content">تخطى إلى المحتوى الرئيسي</a>
 {% include_relative _bunyan-header.html %}
 <main id="main-content" class="motion-main">
-<section class="inner-hero page-hero"><div class="container page-hero-grid"><div class="page-hero-copy"><div class="crumb"><a href="/">الرئيسية</a><span aria-hidden="true">‹</span><a href="/services.html">الخدمات</a></div><span class="page-eyebrow">خدمات بنيان العزل</span><h1>ترميم المباني بالرياض</h1><p class="inner-lead">ترميم آثار الرطوبة والتقشر والشقوق في الرياض يبدأ بفحص السبب ومعالجته قبل إعادة تجهيز السطح والتشطيب.</p></div><figure class="page-hero-media"><img src="/bunyan-service-restoration.jpg" alt="صورة توضيحية: ترميم المباني بالرياض" decoding="async" loading="lazy"></figure></div></section>
-<div class="inner-content inner-shell"><div class="container page-stack"><section class="page-block"><h2>الترميم يبدأ بعد فهم سبب التلف</h2><p class="page-lead">الدهان فوق الرطوبة أو تغطية التشقق قد يخفي أثر المشكلة مؤقتاً. نراجع السبب وحالة السطح قبل تحديد ما يُعالج وما يُعاد تشطيبه.</p></section><section class="page-block"><h2>حالات تستدعي الفحص</h2><div class="service-cards"><section class="inner-card page-card"><h3>تقشر اللياسة أو الدهان</h3><p>نبحث عن الرطوبة ومصدرها قبل إصلاح الطبقات المتضررة وإعادة التشطيب.</p></section><section class="inner-card page-card"><h3>شقوق أو سطح متفتت</h3><p>يختلف التعامل باختلاف مكان الشرخ وطبيعته. الشقوق المتزايدة أو التي يُحتمل أن تكون إنشائية تحتاج إلى تقييم مختص قبل أي معالجة سطحية.</p></section><section class="inner-card page-card"><h3>تلف بعد تسرب سابق</h3><p>نتأكد من معالجة السبب قبل تحديد الأجزاء التي تحتاج إلى ترميم، مع مراعاة حالة السطح والرطوبة المتبقية.</p></section></div></section><section class="page-block"><h2>خطوات العمل</h2><ol class="page-timeline"><li><span aria-hidden="true">01</span><div><h3>فحص وتوثيق</h3><p>يُحدد نطاق التلف والمناطق المعرضة للرطوبة.</p></div></li><li><span aria-hidden="true">02</span><div><h3>معالجة وتجهيز</h3><p>يُعالج السبب وتُجهز المنطقة حسب ما يتطلبه العمل.</p></div></li><li><span aria-hidden="true">03</span><div><h3>إعادة التشطيب</h3><p>تُستكمل المعالجة والتشطيبات ويُراجع النطاق عند التسليم.</p></div></li></ol></section><section class="page-block"><h2>خدمات مرتبطة</h2><div class="article-topics"><a href="/leak-detection.html">كشف تسربات المياه</a><a href="/roof-insulation.html">عزل الأسطح</a></div></section><aside class="inner-card inner-cta page-card"><div><h2>متردد تعالج الرطوبة أو تبدأ الترميم؟</h2><p>أرسل صورة للمكان ومتى لاحظت المشكلة.</p></div><a class="btn btn-primary" href="https://wa.me/966544404693">تواصل على واتساب</a></aside></div></div>
+<section class="inner-hero page-hero"><div class="container page-hero-grid"><div class="page-hero-copy"><div class="crumb"><a href="/">الرئيسية</a><span aria-hidden="true">‹</span><a href="/services.html">الخدمات</a></div><span class="page-eyebrow">خدمات بنيان العزل</span><h1>ترميم المباني بالرياض</h1><p class="inner-lead">ترميم آثار الرطوبة والتقشر والشقوق في الرياض يبدأ بفحص السبب ومعالجته قبل إعادة تجهيز السطح والتشطيب.</p><div class="page-hero-actions"><a class="btn btn-gold" href="https://wa.me/966544404693" data-bunyan-intent="request_inspection">اطلب معاينة عبر واتساب</a><a class="btn btn-outline-light" href="#service-details">تفاصيل الخدمة</a></div></div><figure class="page-hero-media"><img width="614" height="442" src="/bunyan-service-restoration.webp" alt="صورة توضيحية: ترميم المباني بالرياض" decoding="async" loading="lazy"><figcaption>صورة تطبيقية للتوضيح</figcaption></figure></div></section>
+<div class="inner-content inner-shell"><div class="container page-stack" id="service-details"><section class="page-block"><h2>الترميم يبدأ بعد فهم سبب التلف</h2><p class="page-lead">الدهان فوق الرطوبة أو تغطية التشقق قد يخفي أثر المشكلة مؤقتاً. نراجع السبب وحالة السطح قبل تحديد ما يُعالج وما يُعاد تشطيبه.</p></section><section class="page-block"><h2>حالات تستدعي الفحص</h2><div class="service-cards"><section class="inner-card page-card"><h3>تقشر اللياسة أو الدهان</h3><p>نبحث عن الرطوبة ومصدرها قبل إصلاح الطبقات المتضررة وإعادة التشطيب.</p></section><section class="inner-card page-card"><h3>شقوق أو سطح متفتت</h3><p>يختلف التعامل باختلاف مكان الشرخ وطبيعته. الشقوق المتزايدة أو التي يُحتمل أن تكون إنشائية تحتاج إلى تقييم مختص قبل أي معالجة سطحية.</p></section><section class="inner-card page-card"><h3>تلف بعد تسرب سابق</h3><p>نتأكد من معالجة السبب قبل تحديد الأجزاء التي تحتاج إلى ترميم، مع مراعاة حالة السطح والرطوبة المتبقية.</p></section></div></section><section class="page-block"><h2>خطوات العمل</h2><ol class="page-timeline"><li><span aria-hidden="true">01</span><div><h3>فحص وتوثيق</h3><p>يُحدد نطاق التلف والمناطق المعرضة للرطوبة.</p></div></li><li><span aria-hidden="true">02</span><div><h3>معالجة وتجهيز</h3><p>يُعالج السبب وتُجهز المنطقة حسب ما يتطلبه العمل.</p></div></li><li><span aria-hidden="true">03</span><div><h3>إعادة التشطيب</h3><p>تُستكمل المعالجة والتشطيبات ويُراجع النطاق عند التسليم.</p></div></li></ol></section><section id="restoration-schematic" class="page-block technical-section"><h2>الفرق بين معالجة السبب وإخفاء الأثر</h2><div class="technical-grid"><figure class="technical-figure"><div class="technical-heading"><bdi lang="en">BUNYAN / M-01</bdi><span>رسم توضيحي</span></div><svg viewBox="0 0 440 270" aria-hidden="true" focusable="false"><path d="M27 63 H203 V208 H27Z M237 63 H413 V208 H237Z" fill="#203f35" stroke="#8db09b" stroke-width="2"/><path d="M47 91 H183 M47 135 H183 M47 180 H183 M256 91 H393 M256 135 H393 M256 180 H393" stroke="#82a18c" stroke-width="2"/><path d="M124 69 109 104 134 124 105 149 129 174 116 204" stroke="#efc780" stroke-width="4" fill="none"/><path d="M56 146 Q93 183 70 203 H29 V163Z" fill="#5e8580"/><path d="M325 69 312 103 337 124 308 149 332 174 319 204" stroke="#a8c78a" stroke-width="7" fill="none"/><g><circle cx="49" cy="46" r="16" fill="#f0d49b"/><text x="49" y="51" text-anchor="middle" fill="#183b31" font-size="13" font-family="sans-serif" font-weight="bold">01</text></g><g><circle cx="392" cy="46" r="16" fill="#f0d49b"/><text x="392" y="51" text-anchor="middle" fill="#183b31" font-size="13" font-family="sans-serif" font-weight="bold">02</text></g></svg><figcaption>قبل وبعد في رسم تعليمي يوضح الفكرة فقط. الصورتان ليستا توثيقاً لمشروع عميل.</figcaption></figure><ol class="technical-key"><li><bdi>01</bdi><div><h3>قبل المعالجة</h3><p>يُفحص سبب الرطوبة وطبيعة الشرخ. تُراجع الأسطح المفككة والمواضع التي قد تحتاج تقييماً إنشائياً.</p></div></li><li><bdi>02</bdi><div><h3>بعد معالجة السبب</h3><p>يُجهّز السطح وتُعالج الشقوق بالطريقة المناسبة. تُراجع حالة الجفاف قبل إعادة التشطيب والمتابعة.</p></div></li></ol></div></section><section class="page-block "><h2>السلامة قبل الترميم</h2><p class="page-lead">إذا اتسع الشرخ بسرعة أو ظهرت حركة أو أجزاء مهددة بالسقوط، ابتعد عن الموضع واطلب تقييماً من مختص قبل أعمال التشطيب. وجود ماء قرب نقطة كهرباء يستدعي ترك المكان وتقييمه بأمان.</p></section><section class="page-block "><h2>أسئلة عن الخدمة</h2><div class="page-questions"><details class="inner-card page-card question-card"><summary>هل يكفي دهان مكان الرطوبة؟</summary><p>لا إذا بقي سبب البلل. حدد المصدر وعالجه، ثم تحقق من جفاف السطح قبل إعادة التشطيب.</p></details><details class="inner-card page-card question-card"><summary>هل كل الشقوق تعالج بالطريقة نفسها؟</summary><p>لا. يختلف الإجراء حسب موضع الشرخ ونوعه واستقراره. الشرخ المتسع أو المصحوب بحركة يحتاج تقييماً مناسباً قبل تغطيته.</p></details></div></section><section class="page-block"><h2>خدمات مرتبطة</h2><div class="article-topics"><a href="/leak-detection.html">كشف تسربات المياه</a><a href="/roof-insulation.html">عزل الأسطح</a></div></section><aside class="inner-card inner-cta page-card"><div><h2>متردد تعالج الرطوبة أو تبدأ الترميم؟</h2><p>أرسل صورة للمكان ومتى لاحظت المشكلة.</p></div><a class="btn btn-primary" href="https://wa.me/966544404693" data-bunyan-intent="click_quote_button">استفسر عن عرض سعر</a></aside></div></div>
 </main>
 {% include_relative _bunyan-footer.html %}
 </body>
